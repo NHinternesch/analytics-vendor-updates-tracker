@@ -5,6 +5,18 @@
       "name": "Google Analytics",
       "updates": [
         {
+          "title": "New data ingestion classification",
+          "description": "We've introduced a new traffic channel classification called unassigned imported to help you better organize your ingested non-tag/SDK imported event data. If you import customer key events offline that cannot be associated with an active online user session, Google Analytics will classify this…",
+          "date": "2026-12-07",
+          "url": "https://support.google.com/analytics/answer/9164320#12072026"
+        },
+        {
+          "title": "Conversion suggestions in Google Analytics",
+          "description": "We've introduced conversion suggestions to make it easier to set up conversion measurement. If your property has active key events but no conversions, we now provide recommendations to create them. You'll see these suggestions on your Home page, in reports in the Advertising section, and when you…",
+          "date": "2026-11-18",
+          "url": "https://support.google.com/analytics/answer/9164320#11182026"
+        },
+        {
           "title": "Google Analytics for Firebase (GA4F) SDK agent skills",
           "description": "App developers leveraging the GA4F SDK can now use Firebase agent skills to empower your coding agents to make changes to your behavioral and conversion tracking for your iOS and Android apps. Initial integration and screen view logging are supported, with support for additional development tasks…",
           "date": "2026-11-18",
@@ -1225,5 +1237,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-24T11:47:02.327Z"
+  "lastUpdated": "2026-12-09T13:54:32.817Z"
 }
