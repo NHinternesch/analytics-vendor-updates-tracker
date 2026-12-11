@@ -5,6 +5,12 @@
       "name": "Google Analytics",
       "updates": [
         {
+          "title": "Google Search Generative AI metrics in Google Analytics",
+          "description": "You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics. A new Generative AI pages report shows impressions, clicks, and click-through rate (CTR) for each of your pages. You can also break this data down by…",
+          "date": "2026-12-10",
+          "url": "https://support.google.com/analytics/answer/9164320#12102026"
+        },
+        {
           "title": "New data ingestion classification",
           "description": "We've introduced a new traffic channel classification called unassigned imported to help you better organize your ingested non-tag/SDK imported event data. If you import customer key events offline that cannot be associated with an active online user session, Google Analytics will classify this…",
           "date": "2026-12-07",
@@ -1237,5 +1243,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-09T13:54:32.817Z"
+  "lastUpdated": "2026-12-11T17:19:36.107Z"
 }
