@@ -5,6 +5,12 @@
       "name": "Google Analytics",
       "updates": [
         {
+          "title": "Multi-source event deduplication",
+          "description": "Support for multi-source event deduplication using transaction IDs is now available in Google Analytics. When you upload purchase events using data import or server-to-server solutions, unique transaction IDs reconcile that data with events collected from your website tags or SDKs. Reconciling…",
+          "date": "2026-12-11",
+          "url": "https://support.google.com/analytics/answer/9164320#12112026"
+        },
+        {
           "title": "Google Search Generative AI metrics in Google Analytics",
           "description": "You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics. A new Generative AI pages report shows impressions, clicks, and click-through rate (CTR) for each of your pages. You can also break this data down by…",
           "date": "2026-12-10",
@@ -1243,5 +1249,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-11T17:19:36.107Z"
+  "lastUpdated": "2026-12-12T16:13:24.479Z"
 }
