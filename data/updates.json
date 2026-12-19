@@ -647,6 +647,42 @@
       "name": "Amplitude",
       "updates": [
         {
+          "title": "Weekly Slack Notifications for Data Assistant",
+          "description": "Weekly Slack notifications to promote deeper engagement and early adoption of Data Assistant for data governance.",
+          "date": "2026-12-17",
+          "url": "https://amplitude.com/releases/weekly-slack-notifications-for-data-assistant"
+        },
+        {
+          "title": "Portfolio view for Guides, Surveys, and Themes",
+          "description": "Portfolio projects in Guides & Surveys now render cross-project tables for Guides, Surveys, and Themes across all source projects a user has access to, replacing the old empty state.",
+          "date": "2026-12-11",
+          "url": "https://amplitude.com/releases/portfolio-view-for-guides-surveys-and-themes"
+        },
+        {
+          "title": "Revamped Guides & Surveys tabs on User Profiles",
+          "description": "The Guides and Surveys tabs on User Profiles have been overhauled so you can inspect a user’s full interaction history, read their survey answers inline, and jump straight to their Guides & Surveys events in the Activity timeline.",
+          "date": "2026-12-11",
+          "url": "https://amplitude.com/releases/revamped-guides-surveys-tabs-on-user-profiles"
+        },
+        {
+          "title": "Mobile Checklists in Guides & Surveys",
+          "description": "Checklists are now available on iOS, Android, React Native, and Flutter! Customers can bring the checklist experience they already use on web into their mobile apps, helping users work through tasks and track progress toward a goal.",
+          "date": "2026-12-10",
+          "url": "https://amplitude.com/releases/mobile-checklists-in-guides-surveys"
+        },
+        {
+          "title": "Prioritization",
+          "description": "Prioritization is now generally available, bringing enhanced views and controls to manage guides and surveys quickly.",
+          "date": "2026-11-30",
+          "url": "https://amplitude.com/releases/prioritization"
+        },
+        {
+          "title": "Custom event changes in the Trust Center audit log",
+          "description": "Creating, renaming, updating and deleting custom events now writes an entry to the Trust Center audit log. Admins can review custom event changes in the same place as the rest of their org’s activity, with who made the change, when, in which project, and what changed.",
+          "date": "2026-11-24",
+          "url": "https://amplitude.com/releases/custom-event-changes-in-the-trust-center-audit-log"
+        },
+        {
           "title": "Taxonomy MCP — Rename or hide property values",
           "description": "Rename or hide event and user property values through an AI assistant, with a preview before applying changes across your project.",
           "date": "2026-11-13",
@@ -1209,45 +1245,9 @@
           "description": "Session Replay now supports per-URL masking rules. You can override the default masking level for specific pages using glob patterns — e.g. apply Conservative masking to /checkout/** while keeping Light masking everywhere else — without changing global settings.",
           "date": "2026-04-24",
           "url": "https://amplitude.com/releases/page-level-url-masking-for-session-replay"
-        },
-        {
-          "title": "Amplitude Wizard CLI: Agentic Onboarding for Builders",
-          "description": "The Amplitude Wizard CLI is an AI-powered command-line tool that guides developers through setting up their codebase and tracking events with Amplitude, removing the friction of manual SDK setup and instrumentation decisions.",
-          "date": "2026-04-21",
-          "url": "https://amplitude.com/releases/amplitude-wizard-cli-agentic-onboarding"
-        },
-        {
-          "title": "Property Category",
-          "description": "What it is: Events in Amplitude have supported categories for some time, grouping taxonomy items into clusters like Onboarding, Checkout, or Marketing. That same support now extends to event and user properties. A sortable, filterable category column appears on both the Event Properties and User…",
-          "date": "2026-04-17",
-          "url": "https://amplitude.com/releases/property-category"
-        },
-        {
-          "title": "Feature Flag and Experiment targeting based on First Seen Timestamp",
-          "description": "What it is: Remote evaluation for flags and experiments now includes a built-in \"First Seen\" user property, pulled from the amp ID table at evaluation time. Flags and experiments can target on this value directly, bypassing the cohort membership update cycle that makes new-user targeting…",
-          "date": "2026-04-16",
-          "url": "https://amplitude.com/releases/feature-flag-and-experiment-targeting-based-on-first-seen-timestamp"
-        },
-        {
-          "title": "Replay Insights",
-          "description": "Replay Insights uses AI to scan your replays at scale and surface a bird's-eye view of what's happening across your entire product",
-          "date": "2026-04-15",
-          "url": "https://amplitude.com/releases/replay-insights"
-        },
-        {
-          "title": "Bookmarkable Session Replays",
-          "description": "What it is: Bookmarking flags a replay so you can find it again later. All bookmarked replays appear in a card grid on the Introspection dashboard, organized by thumbnail, session date and time, and user ID. Bookmarked replays are also protected from auto-deletion, staying available even as others…",
-          "date": "2026-04-14",
-          "url": "https://amplitude.com/releases/bookmarkable-session-replays"
-        },
-        {
-          "title": "Web Experiment: Mobile Simulator",
-          "description": "Preview web experiments in mobile aspect ratios",
-          "date": "2026-04-10",
-          "url": "https://amplitude.com/releases/web-experiment-mobile-simulator-beta"
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-12T16:13:24.479Z"
+  "lastUpdated": "2026-12-19T07:11:32.196Z"
 }
