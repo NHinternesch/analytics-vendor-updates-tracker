@@ -23,9 +23,6 @@
       --warning: #f59e0b;
       --error: #ef4444;
       
-      --font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
-      --font-family-heading: 'Segoe UI', 'Roboto', sans-serif;
-      
       --spacing-xs: 0.25rem;
       --spacing-sm: 0.5rem;
       --spacing-md: 1rem;
@@ -46,6 +43,7 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
+      font-family: Arial, sans-serif;
     }
 
     html, body {
@@ -53,7 +51,6 @@
     }
 
     body {
-      font-family: var(--font-family-sans);
       background-color: var(--background);
       color: var(--foreground);
       line-height: 1.5;
@@ -98,7 +95,6 @@
     .header-title {
       font-size: 1.25rem;
       font-weight: 700;
-      font-family: var(--font-family-heading);
       letter-spacing: -0.025em;
       color: white;
     }
@@ -275,7 +271,6 @@
     .content-title {
       font-size: 1.875rem;
       font-weight: 700;
-      font-family: var(--font-family-heading);
       letter-spacing: -0.025em;
     }
 
@@ -328,32 +323,21 @@
       flex-wrap: wrap;
     }
 
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: var(--spacing-xs) var(--spacing-sm);
-      font-size: 0.75rem;
+    .vendor {
+      font-size: 0.875rem;
       font-weight: 600;
-      border-radius: var(--radius-sm);
-      background-color: var(--muted);
-      color: var(--foreground);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
     }
 
-    .badge-adobe {
-      background-color: rgba(239, 68, 68, 0.15);
+    .vendor-adobe {
       color: #dc2626;
     }
 
-    .badge-amplitude {
-      background-color: rgba(59, 130, 246, 0.15);
+    .vendor-amplitude {
       color: #2563eb;
     }
 
-    .badge-google {
-      background-color: rgba(249, 115, 22, 0.15);
-      color: #ea580c;
+    .vendor-google {
+      color: #c2410c;
     }
 
     .date-badge {
@@ -375,7 +359,6 @@
       font-weight: 700;
       color: var(--foreground);
       margin-top: var(--spacing-md);
-      font-family: var(--font-family-heading);
     }
 
     .card-description {
@@ -533,8 +516,8 @@
       </div>
       
       <div class="header-info">
-        <div class="last-updated">Last Updated</div>
-        <div class="last-updated-time" id="lastUpdatedTime">Loading...</div>
+        <div class="last-updated-time" id="lastChecked"></div>
+        <div class="last-updated" id="lastUpdatedTime">Loading...</div>
       </div>
     </div>
   </header>
@@ -643,6 +626,7 @@
         this.loadingContainer = document.getElementById('loadingContainer');
         this.emptyState = document.getElementById('emptyState');
         this.lastUpdatedTime = document.getElementById('lastUpdatedTime');
+        this.lastChecked = document.getElementById('lastChecked');
       }
       
       setupEventListeners() {
@@ -694,7 +678,8 @@
           });
         });
         
-        this.allUpdates.sort((a, b) => new Date(b.date) - new Date(a.date));
+        // Dates may be YYYY-MM-DD, YYYY-MM or YYYY; as strings they sort correctly
+        this.allUpdates.sort((a, b) => b.date.localeCompare(a.date));
       }
       
       filterUpdates() {
@@ -734,9 +719,12 @@
       render() {
         this.loadingContainer.style.display = 'none';
         
-        // Update last updated time
+        // "Checked" is the last scrape; "new content" is when it last found something
         if (this.data && this.data.lastUpdated) {
-          this.lastUpdatedTime.textContent = this.formatDate(this.data.lastUpdated);
+          this.lastUpdatedTime.textContent = `Last new content: ${this.formatDate(this.data.lastUpdated)}`;
+        }
+        if (this.data && this.data.lastChecked) {
+          this.lastChecked.textContent = `Checked ${this.formatDate(this.data.lastChecked)}`;
         }
         
         this.renderCompetitorList();
@@ -754,7 +742,7 @@
           }
           
           button.innerHTML = `
-            <span>${competitor.name}</span>
+            <span>${this.escapeHtml(competitor.name)}</span>
             <span class="competitor-count">${competitor.updates.length}</span>
           `;
           
@@ -786,19 +774,19 @@
               <div class="card-header-top">
                 <div style="flex: 1;">
                   <div class="card-meta">
-                    <span class="badge ${this.getBadgeClass(update.competitorName)}">${this.escapeHtml(update.competitorName)}</span>
+                    <span class="vendor ${this.getVendorClass(update.competitorName)}">${this.escapeHtml(update.competitorName)}</span>
                     <span class="date-badge">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="12" cy="12" r="10"></circle>
                         <polyline points="12 6 12 12 16 14"></polyline>
                       </svg>
-                      ${update.date}
+                      ${this.escapeHtml(update.date)}
                     </span>
                   </div>
                   <h3 class="card-title">${this.escapeHtml(update.title)}</h3>
                 </div>
                 <a 
-                  href="${this.escapeHtml(update.url || '#')}" 
+                  href="${this.escapeHtml(this.safeUrl(update.url))}"
                   target="_blank" 
                   rel="noopener noreferrer"
                   class="external-link"
@@ -819,17 +807,20 @@
         `).join('');
       }
       
-      getBadgeClass(competitorName) {
-        if (competitorName.includes('Adobe')) return 'badge-adobe';
-        if (competitorName.includes('Amplitude')) return 'badge-amplitude';
-        if (competitorName.includes('Google')) return 'badge-google';
+      getVendorClass(competitorName) {
+        if (competitorName.includes('Adobe')) return 'vendor-adobe';
+        if (competitorName.includes('Amplitude')) return 'vendor-amplitude';
+        if (competitorName.includes('Google')) return 'vendor-google';
         return '';
       }
 
       escapeHtml(text) {
-        const div = document.createElement('div');
-        div.textContent = text;
-        return div.innerHTML;
+        const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+        return String(text ?? '').replace(/[&<>"']/g, (char) => entities[char]);
+      }
+
+      safeUrl(url) {
+        return /^https?:\/\//i.test(url || '') ? url : '#';
       }
     }
 

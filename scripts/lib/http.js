@@ -1,43 +1,39 @@
-import axios from 'axios';
-
 const USER_AGENT = 'Mozilla/5.0 (compatible; AnalyticsVendorTracker/2.0; +https://github.com/NHinternesch/analytics-vendor-updates-tracker)';
 
-/**
- * Fetch a URL as text, retrying transient failures with a short backoff.
- * Throws on a non-2xx response so a broken source surfaces as an error
- * rather than as an empty result.
- */
-export async function fetchText(url, { timeout = 20000, retries = 2 } = {}) {
-  let lastError;
+const ATTEMPTS = 3;
+const TIMEOUT = 20000;
+const MAX_WAIT = 60000;
 
-  for (let attempt = 0; attempt <= retries; attempt++) {
-    if (attempt > 0) {
-      await delay(1000 * attempt);
-    }
+/** Fetch a URL as text. Retries transient failures, throws on anything else. */
+export async function fetchText(url) {
+  for (let attempt = 1; ; attempt++) {
+    let error;
+    let wait = 1000 * attempt;
 
     try {
-      const response = await axios.get(url, {
+      const response = await fetch(url, {
         headers: { 'User-Agent': USER_AGENT },
-        timeout,
-        responseType: 'text',
-        transformResponse: [(body) => body],
-        validateStatus: () => true
+        signal: AbortSignal.timeout(TIMEOUT)
       });
+      if (response.ok) return await response.text();
 
-      if (response.status >= 200 && response.status < 300) {
-        return String(response.data);
+      error = new Error(`HTTP ${response.status} from ${url}`);
+
+      if (response.status === 429) {
+        // Rate limits need far longer to clear than a blip does.
+        const seconds = Number(response.headers.get('retry-after') ?? 15 * attempt);
+        wait = Math.min((seconds || 0) * 1000, MAX_WAIT);
+      } else if (response.status < 500) {
+        // A bad path or a removed page will not fix itself.
+        attempt = ATTEMPTS;
       }
-
-      lastError = new Error(`HTTP ${response.status} from ${url}`);
-
-      // Client errors (bad path, gone) will not fix themselves on retry.
-      if (response.status >= 400 && response.status < 500) break;
-    } catch (error) {
-      lastError = error;
+    } catch (cause) {
+      error = new Error(`${cause.cause?.message || cause.message} (${url})`, { cause });
     }
-  }
 
-  throw lastError;
+    if (attempt >= ATTEMPTS) throw error;
+    await delay(wait);
+  }
 }
 
 export function delay(ms) {

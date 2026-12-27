@@ -1,29 +1,22 @@
 import http from 'http';
 import { readFileSync } from 'fs';
-import { join, dirname } from 'path';
+import { join, dirname, sep } from 'path';
 import { fileURLToPath } from 'url';
+import { loadSiteData } from './lib/site-data.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
+const PUBLIC_DIR = join(__dirname, '../public');
 const PORT = process.env.PORT || 3000;
 
 const server = http.createServer((req, res) => {
-  // Set CORS headers
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-
-  if (req.method === 'OPTIONS') {
-    res.writeHead(200);
-    res.end();
-    return;
-  }
+  const { pathname } = new URL(req.url, 'http://localhost');
 
   // API endpoint for updates
-  if (req.url === '/api/updates') {
+  if (pathname === '/api/updates') {
     try {
-      const data = readFileSync(join(__dirname, '../data/updates.json'), 'utf-8');
+      const data = JSON.stringify(loadSiteData());
       res.writeHead(200, { 'Content-Type': 'application/json' });
       res.end(data);
     } catch (error) {
@@ -34,11 +27,11 @@ const server = http.createServer((req, res) => {
   }
 
   // Serve static files
-  let filePath = req.url === '/' ? '/index.html' : req.url;
-  filePath = join(__dirname, '../public', filePath);
-
   try {
-    const content = readFileSync(filePath, 'utf-8');
+    const filePath = join(PUBLIC_DIR, pathname === '/' ? 'index.html' : decodeURIComponent(pathname));
+    if (!filePath.startsWith(PUBLIC_DIR + sep)) throw new Error('Outside public directory');
+
+    const content = readFileSync(filePath);
     const contentType = filePath.endsWith('.json') ? 'application/json' :
                        filePath.endsWith('.js') ? 'application/javascript' :
                        filePath.endsWith('.css') ? 'text/css' :
@@ -53,6 +46,7 @@ const server = http.createServer((req, res) => {
   }
 });
 
-server.listen(PORT, () => {
+// Loopback only: this is a development server.
+server.listen(PORT, 'localhost', () => {
   console.log(`Server running at http://localhost:${PORT}/`);
 });

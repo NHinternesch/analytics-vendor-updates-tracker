@@ -18,9 +18,13 @@ export function toPlainText(input, { maxLength = 300 } = {}) {
 
   // Emphasis, inline code and heading markers.
   text = text.replace(/\*\*([^*]+)\*\*/g, '$1');
-  text = text.replace(/(^|\s)[*_]([^*_]+)[*_]/g, '$1$2');
+  text = text.replace(/(^|\s)[*_]([^*_\s][^*_\n]*)[*_](?!\w)/g, '$1$2');
   text = text.replace(/`([^`]+)`/g, '$1');
   text = text.replace(/^#{1,6}\s*/gm, '');
+
+  // List bullets and trailing-backslash line breaks.
+  text = text.replace(/^\s*[-*]\s+/gm, '');
+  text = text.replace(/\\$/gm, '');
 
   text = decodeEntities(text);
   text = text.replace(/\s+/g, ' ').trim();
@@ -29,7 +33,7 @@ export function toPlainText(input, { maxLength = 300 } = {}) {
 }
 
 /** Truncate on a word boundary and mark the cut with an ellipsis. */
-export function truncate(text, maxLength) {
+function truncate(text, maxLength) {
   if (text.length <= maxLength) return text;
 
   const clipped = text.slice(0, maxLength);
@@ -39,7 +43,7 @@ export function truncate(text, maxLength) {
   return `${base.replace(/[\s.,;:]+$/, '')}…`;
 }
 
-export function decodeEntities(text) {
+function decodeEntities(text) {
   const named = {
     amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
     mdash: '—', ndash: '–', hellip: '…', rsquo: '’', lsquo: '‘',
@@ -67,7 +71,7 @@ function safeCodePoint(code) {
 export function normalizeTitle(title) {
   return String(title || '')
     .toLowerCase()
-    .replace(/\s+/g, ' ')
     .replace(/[.,;:!?'"“”‘’()]/g, '')
+    .replace(/[\s-]+/g, ' ')
     .trim();
 }

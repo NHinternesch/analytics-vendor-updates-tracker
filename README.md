@@ -5,7 +5,7 @@ A lightweight, automated daily tracker for monitoring product releases from majo
 ## Stack
 
 - **Frontend**: HTML, CSS, JavaScript
-- **Backend**: Node.js with Axios and Cheerio for web scraping
+- **Backend**: Node.js with htmlparser2 for web scraping
 - **Deployment**: GitHub Pages, GitHub Actions
 
 ## Live Demo

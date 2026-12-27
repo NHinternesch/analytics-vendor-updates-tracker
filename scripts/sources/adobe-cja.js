@@ -1,112 +1,55 @@
-import { fetchText } from '../lib/http.js';
-import { parseDate, isFuture } from '../lib/dates.js';
-import { toPlainText, truncate } from '../lib/text.js';
+import { gridRows } from '../lib/markdown.js';
+import { parseDate } from '../lib/dates.js';
 
-// Adobe authors the Experience League docs in the open, so we read the
-// Markdown source rather than the rendered page. It is stable, versioned and
-// immune to the front-end redesigns that repeatedly broke the HTML scraper.
-const SOURCE_URL = 'https://raw.githubusercontent.com/AdobeDocs/analytics-platform.en/main/help/release-notes/latest.md';
-const PAGE_URL = 'https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest';
+const ORIGIN = 'https://experienceleague.adobe.com';
+const RELEASES_URL = `${ORIGIN}/en/docs/analytics-platform/using/releases`;
 
-// Features listed under this heading are announced but not shipped.
-const POSTPONED_HEADING = /^##\s+Postponed features/im;
+// Adobe creates a year's archive page only once that year's first releases are
+// archived, so move on to it with a few months' delay. `latest` covers the gap.
+const archiveYear = new Date(Date.now() - 120 * 86400000).getUTCFullYear();
 
+/**
+ * Release notes as Markdown, one table row per feature. The last two columns
+ * are the rollout and general availability dates; what precedes them is the
+ * bold title and the description, in one column or (until 2025) two.
+ */
 export default {
   id: 'adobe-cja',
   name: 'Adobe CJA',
-  homepage: PAGE_URL,
+  urls: ['latest', archiveYear, archiveYear - 1].map((page) => `${RELEASES_URL}/${page}.md`),
+  minExpected: 25,
+  maxAgeDays: 100, // longest gap so far, over the 2025 holidays: 85 days
 
-  // The page covers one release cycle, so the row count legitimately varies.
-  // Structural breakage is caught by the explicit throw below instead.
-  minExpected: 1,
-
-  async fetchUpdates() {
-    const markdown = await fetchText(SOURCE_URL);
-
-    const body = stripFrontmatter(markdown).split(POSTPONED_HEADING)[0];
-    const rows = body.split('\n').filter((line) => line.trim().startsWith('|'));
-
+  parse(markdown) {
+    // Postponed features are announced, not released.
+    const [released] = markdown.split(/^## Postponed features/m);
     const items = [];
-    let parsedRows = 0;
 
-    for (const row of rows) {
-      const cells = splitRow(row);
-      if (cells.length < 2) continue;
-
-      const [featureCell, rolloutCell = '', availabilityCell = ''] = cells;
-
-      // Skip the header and the `|---|---|` separator.
-      if (/^-{2,}$/.test(featureCell.replace(/[\s|]/g, ''))) continue;
-      if (/^feature and description$/i.test(featureCell.trim())) continue;
-
-      const titleMatch = featureCell.match(/\*\*(.+?)\*\*/s);
-      if (!titleMatch) continue;
-
-      const title = truncate(toPlainText(titleMatch[1]), 150);
+    for (const cells of gridRows(released)) {
+      const content = cells.slice(0, -2).join('\n');
+      const [bold, title] = content.match(/^\s*\*\*(.+?)\*\*\\?/s) || [];
       if (!title) continue;
 
-      parsedRows++;
-
-      // Prefer the rollout date: it is when customers actually start seeing
-      // the feature, and it is the earlier of the two.
-      const date = firstReleasedDate([rolloutCell, availabilityCell]);
-      if (!date) continue;
-
-      const description = toPlainText(featureCell.replace(titleMatch[0], ''));
-      if (!description || description.length < 20) continue;
+      const description = content.slice(bold.length);
+      // Drop "(Originally planned for …)" so an old date is never used.
+      const [rollout, availability] = cells.slice(-2).map((cell) => cell.replace(/\([^)]*\)/g, ''));
 
       items.push({
         title,
         description,
-        date,
-        url: documentationLink(featureCell) || PAGE_URL
+        date: parseDate(rollout) || availability,
+        url: documentationLink(description) || `${RELEASES_URL}/latest`
       });
-    }
-
-    if (parsedRows === 0) {
-      throw new Error(`No feature rows found in ${SOURCE_URL} — the release notes format has likely changed`);
     }
 
     return items;
   }
 };
 
-function stripFrontmatter(markdown) {
-  return markdown.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '');
-}
+/** First Adobe docs link in the text, else the first link of any kind. */
+function documentationLink(text) {
+  const links = [...text.matchAll(/\]\(((?:https?:\/\/|\/en\/docs\/)[^\s)]+)/g)]
+    .map((match) => new URL(match[1], ORIGIN).href);
 
-/** Split a Markdown table row into cells, honouring escaped pipes. */
-function splitRow(row) {
-  return row
-    .trim()
-    .replace(/^\|/, '')
-    .replace(/\|$/, '')
-    .split(/(?<!\\)\|/)
-    .map((cell) => cell.replace(/\\\|/g, '|').trim());
-}
-
-/** First date among the cells that is parseable and not in the future. */
-function firstReleasedDate(cells) {
-  for (const cell of cells) {
-    // Drop parentheticals like "TBD<p>(Originally planned for October 29, 2025)</p>"
-    // so a superseded date is never mistaken for the real one.
-    const cleaned = cell.replace(/<p>[\s\S]*?<\/p>/gi, ' ').trim();
-    if (!cleaned || /TBD/i.test(cleaned)) continue;
-
-    const date = parseDate(cleaned);
-    if (date && !isFuture(date)) return date;
-  }
-
-  return null;
-}
-
-/**
- * Adobe's rows often reference the feature's documentation. Only absolute
- * links are usable — the repo-relative `/help/....md` paths do not map onto
- * public Experience League URLs.
- */
-function documentationLink(cell) {
-  const links = [...cell.matchAll(/\]\((https?:\/\/[^\s)]+)\)/g)].map((match) => match[1]);
-
-  return links.find((link) => link.includes('experienceleague.adobe.com')) || links[0] || null;
+  return links.find((link) => link.startsWith(ORIGIN)) || links[0];
 }

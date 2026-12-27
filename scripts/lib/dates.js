@@ -3,56 +3,54 @@ const MONTHS = {
   july: 6, august: 7, september: 8, october: 9, november: 10, december: 11
 };
 
-const LONG_DATE = /\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),?\s+(\d{4})\b/i;
+const MONTH = Object.keys(MONTHS).join('|');
+const LONG_DATE = new RegExp(`\\b(${MONTH})\\s+(\\d{1,2}),?\\s*(\\d{4})\\b`, 'i');
+const MONTH_ONLY = new RegExp(`\\b(${MONTH}),?\\s+(\\d{4})\\b`, 'i');
+const YEAR_ONLY = /\b(20\d{2})\b/;
+
+// RSS dates ("Wed, 17 Dec 2025 …") and ISO 8601.
+const MACHINE_DATE = /^([a-z]{3}, \d{1,2} [a-z]{3} \d{4}|\d{4}-\d{2}-\d{2})\b/i;
 
 /**
- * Parse a date into a `YYYY-MM-DD` string, or return null if it cannot be
- * parsed confidently.
+ * Parse a date as precisely as the text states it: `YYYY-MM-DD`, `YYYY-MM`
+ * ("End of July, 2026") or `YYYY` ("First half of 2026"). Null if there is none.
  *
- * Returning null is deliberate: an earlier version fell back to "today" for
- * anything it could not read, which turned every parse failure into a
- * fake brand-new release.
+ * All three sort correctly as strings. Never hand vague text to `Date`: it
+ * guesses a specific day.
  */
 export function parseDate(input) {
-  if (!input) return null;
+  const text = String(input || '').trim();
 
-  const text = String(input).trim();
-  if (!text) return null;
-
-  // "July 21, 2026" — build in UTC so a local timezone offset cannot shift
-  // the calendar day backwards when serializing.
-  const longMatch = text.match(LONG_DATE);
-  if (longMatch) {
-    const month = MONTHS[longMatch[1].toLowerCase()];
-    const day = Number(longMatch[2]);
-    const year = Number(longMatch[3]);
-
-    if (day >= 1 && day <= 31) {
-      return toIsoDay(Date.UTC(year, month, day));
-    }
+  const long = text.match(LONG_DATE);
+  if (long) {
+    return toIsoDay(Date.UTC(Number(long[3]), MONTHS[long[1].toLowerCase()], Number(long[2])));
   }
 
-  // RFC 822 (RSS pubDate) and ISO 8601 both carry an explicit offset, so the
-  // instant is unambiguous and Date can be trusted here.
-  if (/\d{4}/.test(text)) {
-    const parsed = new Date(text);
-    if (!Number.isNaN(parsed.getTime())) {
-      return parsed.toISOString().slice(0, 10);
-    }
+  if (MACHINE_DATE.test(text)) return toIsoDay(text);
+
+  const month = text.match(MONTH_ONLY);
+  if (month) {
+    return `${month[2]}-${String(MONTHS[month[1].toLowerCase()] + 1).padStart(2, '0')}`;
   }
 
-  return null;
+  return text.match(YEAR_ONLY)?.[1] ?? null;
 }
 
-/** True when an ISO day string is later than today (UTC). */
-export function isFuture(isoDay) {
-  return isoDay > todayIso();
+/** True when a parsed date is later than today (UTC). The current month is not. */
+export function isFuture(date) {
+  return date > todayIso();
+}
+
+/** Whole days between a parsed date and today (UTC). */
+export function daysSince(isoDay) {
+  return Math.round((Date.parse(todayIso()) - Date.parse(isoDay)) / 86400000);
 }
 
 export function todayIso() {
   return new Date().toISOString().slice(0, 10);
 }
 
-function toIsoDay(timestamp) {
-  return new Date(timestamp).toISOString().slice(0, 10);
+function toIsoDay(value) {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString().slice(0, 10);
 }

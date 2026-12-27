@@ -44,12 +44,6 @@
           "title": "Data Manager in Google Analytics (beta)",
           "description": "We’ve launched Data Manager in Google Analytics, a unified hub in your admin console that enables you to seamlessly connect and control product links, data streams, and first-party data. You can also use Data Manager to address diagnostic alerts and monitor connection health. Learn more about Data…",
           "date": "2026-11-06",
-          "url": "https://support.google.com/analytics/answer/9164320#11062026"
-        },
-        {
-          "title": "Data Manager in Google Analytics (beta)",
-          "description": "We’ve launched Data Manager in Google Analytics, a unified hub in your admin console that enables you to seamlessly connect and control product links, data streams, and first-party data. You can also use Data Manager to address diagnostic alerts and monitor connection health. Learn more about Data…",
-          "date": "2026-11-06",
           "url": "https://support.google.com/analytics/answer/9164320"
         },
         {
@@ -69,12 +63,6 @@
           "description": "Google Analytics now supports Include data filters for hostnames, allowing you to create an allowlist of approved domains authorized to send event data to your property. Previously, filtering was limited to Exclude filters, which required ongoing manual updates to keep up with new sources of spam…",
           "date": "2026-09-21",
           "url": "https://support.google.com/analytics/answer/9164320#09212026"
-        },
-        {
-          "title": "Hostname filters",
-          "description": "Google Analytics now supports Include data filters for hostnames, allowing you to create an allowlist of approved domains authorized to send event data to your property. Previously, filtering was limited to Exclude filters, which required ongoing manual updates to keep up with new sources of spam…",
-          "date": "2026-09-21",
-          "url": "https://support.google.com/analytics/answer/9164320#09262026"
         },
         {
           "title": "Dashboards",
@@ -169,12 +157,6 @@
         {
           "title": "Conversion attribution analysis report (Beta)",
           "description": "The Conversion attribution analysis report is a new addition to the advertising workspace that provides customers with the ability to uncover the full value of their marketing channels across the entire customer journey. This report helps you visualize how different touchpoints contribute to your…",
-          "date": "2026-01-16",
-          "url": "https://support.google.com/analytics/answer/9164320#01162026"
-        },
-        {
-          "title": "Cross-channel budgeting (Beta)",
-          "description": "The Google Analytics team is excited to announce the release of cross-channel budgeting. Use cross-channel budgeting to track performance and optimize paid channel investments. Projection plans help you identify areas for improvement and make quick optimization decisions. You can see how…",
           "date": "2026-01-16",
           "url": "https://support.google.com/analytics/answer/9164320#01162026"
         },
@@ -311,76 +293,88 @@
       "name": "Adobe CJA",
       "updates": [
         {
-          "title": "Automatically generate component descriptions",
-          "description": "You can now automatically generate descriptions for dimensions, metrics, calculated metrics, segments, and date ranges. This allows Workspace users to understand which components to use, especially in organizations with large component libraries. You can generate a description for a single…",
-          "date": "2026-10-28",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "In-product experience for Coworker",
-          "description": "Coworker is now available in a chat panel in Analysis Workspace. Coworker uses the project that you have open as context, so you can ask questions about your analysis without explaining what the project contains.Using the in-product experience for Coworker, you can: Summarize the open project, find…",
-          "date": "2026-10-22",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "title": "Customer Journey Analytics API: Advanced date-trended reports",
+          "description": "A new guide describes advanced features of date-trended reports, including date range comparisons and adding segments. For more information, see Advanced date-trended reports in the Customer Journey Analytics API documentation.",
+          "date": "2026-11-01",
+          "url": "https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced"
         },
         {
           "title": "Analyze LLM customer experiences in Analysis Workspace with Conversation Insights",
-          "description": "Customer Journey Analytics now brings unstructured chat data into Analysis Workspace, allowing you to report on LLM-powered browsing and buying experiences that occur across your properties.With this capability, you can: Collect prompts, responses, and agent metadata from conversational agents…",
+          "description": "Customer Journey Analytics now brings unstructured chat data into Analysis Workspace, allowing you to report on LLM-powered browsing and buying experiences that occur across your properties. With this capability, you can: Collect prompts, responses, and agent metadata from conversational agents…",
+          "date": "2026-10-29",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/conversation-insights/overview"
+        },
+        {
+          "title": "Automatically generate descriptions for components and projects",
+          "description": "You can now automatically generate descriptions for dimensions, metrics, calculated metrics, segments, and date ranges. This allows Workspace users to understand which components to use, especially in organizations with large component libraries. You can generate a description for a single…",
+          "date": "2026-10-29",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/add-component-descriptions#automatically-generate-descriptions"
+        },
+        {
+          "title": "Concise legend labels in visualizations",
+          "description": "You can now shorten visualization legend labels, allowing you to tell them apart at a glance. The Concise labels setting intelligently focuses on the information that differentiates one label from another by removing metric, segment, dimension item, or date range names that every label shares…",
+          "date": "2026-10-29",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/freeform-analysis-visualizations#concise-labels"
+        },
+        {
+          "title": "In-product experience for Coworker",
+          "description": "Coworker is now available in a chat panel in Analysis Workspace. Coworker uses the project that you have open as context, so you can ask questions about your analysis without explaining what the project contains. Using the in-product experience for Coworker, you can: Summarize the open project…",
+          "date": "2026-10-29",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker"
+        },
+        {
+          "title": "Journey canvas: Compare percentages",
+          "description": "When comparing a journey to a prior period, you can now enable the new Compare percentages option to show the change in percentage points for each node, arrow, and fallout. This is useful when comparing rates, such as retention between nodes or fallout, because the comparison stays accurate even…",
+          "date": "2026-10-19",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/journey-canvas/configure-journey-canvas#configure-visualization-settings"
+        },
+        {
+          "title": "CX Enterprise Coworker: Ask questions about your content",
+          "description": "You can now use Coworker Chat to get accurate answers about your content from Content Analytics. Ask a specific question, such as “Which images drove the most revenue last quarter?”, or a general one, such as “What kind of content should I prioritize?”. Coworker understands how Content Analytics…",
+          "date": "2026-10-14",
+          "url": "https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions"
+        },
+        {
+          "title": "Adobe Brand Visibility integration",
+          "description": "Connect Adobe Brand Visibility with your organization’s Customer Journey Analytics data so you can measure how AI-driven discovery translates into real website engagement and business outcomes. For more information, see Adobe Brand Visibility integration.",
           "date": "2026-10-08",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv/bv"
         },
         {
           "title": "Read-only permission for the Customer Journey Analytics MCP server",
-          "description": "Administrators can now give users read-only access to the Customer Journey Analytics MCP server. The new [!UICONTROL MCP Read-only Access] permission item gives users access to all read-only tools, without letting them create projects, segments, or calculated metrics.The existing [!UICONTROL MCP…",
+          "description": "Administrators can now give users read-only access to the Customer Journey Analytics MCP server. The new MCP Read-only Access permission item gives users access to all read-only tools, without letting them create projects, segments, or calculated metrics. The existing MCP Access permission item is…",
           "date": "2026-10-06",
           "url": "https://developer.adobe.com/analytics-mcp/docs/guides/permissions"
         },
         {
-          "title": "Adobe Brand Visibility integration",
-          "description": "Connect Adobe Brand Visibility with your organization's Customer Journey Analytics data so you can measure how AI-driven discovery translates into real website engagement and business outcomes.(Documentation link to follow.)",
-          "date": "2026-10-01",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
           "title": "Alert delivery strictly adheres to the configured delay",
-          "description": "Alerts are now delivered at the end of the delay window that you set, regardless of whether data is complete or still being received for the specified event range. Any data that arrives after the delay window is not included in the alert.Previously, alerts included a background processing check…",
+          "description": "Alerts are now delivered at the end of the delay window that you set, regardless of whether data is complete or still being received for the specified event range. Any data that arrives after the delay window is not included in the alert. Previously, alerts included a background processing check…",
           "date": "2026-09-30",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/alerts/alert-builder#alert-builder"
         },
         {
           "title": "Hourly alerts",
-          "description": "You can now set an alert's time granularity to Hourly.Hourly alerts are intended for data that arrives within a given hour. If data has a latency longer than an hour, a longer granularity ensures that the alert evaluates complete data. Check with a data engineer if you're unsure how long data takes…",
+          "description": "You can now set an alert’s time granularity to Hourly. Hourly alerts are intended for data that arrives within a given hour. If data has a latency longer than an hour, a longer granularity ensures that the alert evaluates complete data. Check with a data engineer if you’re unsure how long data…",
           "date": "2026-09-30",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/alerts/alert-builder#alert-builder"
         },
         {
           "title": "Upgrade and implementation skills in CX Enterprise Coworker",
-          "description": "New skills are coming to Coworker. These skills help facilitate smoother and easier upgrades and implementations for Customer Journey Analytics:Implementation guides skills: Generate a tailored list of upgrade or implementation steps and recommendations. Upgrade and implementation guidance can then…",
+          "description": "New skills are coming to Coworker. These skills help facilitate smoother and easier upgrades and implementations for Customer Journey Analytics: Implementation guides skills: Generate a tailored list of upgrade or implementation steps and recommendations. Upgrade and implementation guidance can…",
           "date": "2026-09-30",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "Total population reporting",
-          "description": "You can now analyze and report on entities defined in profile and lookup datasets that exist in a Customer Journey Analytics connection. That analysis and reporting go beyond time-based series of events from event datasets. This ability enables new classes of queries, metrics, and audience…",
-          "date": "2026-09-22",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/implementation-guide"
         },
         {
           "title": "Consent policy filtering and reporting",
-          "description": "You can now report on which visitors match your Adobe Experience Platform consent policies. (Consent policy dimensions and metrics are added to the data views in your connection.)Additionally, you can exclude non-consenting visitors before their data is ingested into Customer Journey Analytics. For…",
+          "description": "You can now report on which visitors match your Adobe Experience Platform consent policies. (Consent policy dimensions and metrics are added to the data views in your connection.) Additionally, you can exclude non-consenting visitors before their data is ingested into Customer Journey Analytics…",
           "date": "2026-09-21",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "Content Analytics: Paid media data",
-          "description": "Paid media is now available as a third channel for Content Analytics. See updates to overview, channel configuration, components, and reports.",
-          "date": "2026-09-04",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/consent-reporting-filtering/consent-overview"
         },
         {
           "title": "Support for additional data usage labels",
-          "description": "Customer Journey Analytics now supports the following additional data usage labels for elements within a dataset:C2: Restrict third-party data export (available now) C3: Restrict directly identifiable data combination (available now) C9: Restrict data science (planned to release in August or…",
+          "description": "Customer Journey Analytics now supports the following additional data usage labels for elements within a dataset: C2: Restrict third-party data export (available now) C3: Restrict directly identifiable data combination (available now) C9: Restrict data science (planned to release in August or…",
           "date": "2026-09-03",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-governance"
         },
         {
           "title": "Customer Journey Analytics MCP server plugin",
@@ -389,28 +383,28 @@
           "url": "https://developer.adobe.com/analytics-mcp/docs/guides/chatgpt"
         },
         {
-          "title": "B2B: Person to account stitching",
-          "description": "B2B account stitching enriches your event datasets with account information and enables complete analysis across the full customer journey in Customer Journey Analytics. When events lack an account ID, which Customer Journey Analytics B2B edition requires for ingestion, account stitching derives…",
-          "date": "2026-08-31",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
           "title": "B2B: Person-to-account stitching",
           "description": "B2B account stitching enriches your event datasets with account information and enables complete analysis across the full customer journey in Customer Journey Analytics. When events lack an account ID, which Customer Journey Analytics B2B edition requires for ingestion, account stitching derives…",
           "date": "2026-08-31",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/b2b/b2b-person-to-account-stitching"
+        },
+        {
+          "title": "Content Analytics: Paid media data",
+          "description": "Paid media is now available as a third channel for Content Analytics. For more information, see Guided configuration for paid media channel and Paid media automatic configuration.",
+          "date": "2026-08-31",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/guided#paid-media"
         },
         {
           "title": "Limit segments to the reporting date range",
-          "description": "Data in a Workspace report can extend beyond the reporting date range when a segment includes date range components.A new option is now available that allows you to limit results to the reporting date range regardless of any date components included in the segment. This option is available when…",
+          "description": "Data in a Workspace report can extend beyond the reporting date range when a segment includes date range components. A new option is now available that allows you to limit results to the reporting date range regardless of any date components included in the segment. This option is available when…",
           "date": "2026-08-26",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/segments/seg-builder#components"
         },
         {
           "title": "Journey canvas enhancements",
-          "description": "The following Journey canvas enhancements are now available:Compare the journey to a prior time frame. Compare the current journey to the journey 4 weeks prior, 2 quarters prior, 1 year prior, or to a custom date range. For a selected node, show the top dimension items that come after the selected…",
+          "description": "The following Journey canvas enhancements are now available: Compare the journey to a prior time frame. Compare the current journey to the journey 4 weeks prior, 2 quarters prior, 1 year prior, or to a custom date range. For a selected node, show the top dimension items that come after the selected…",
           "date": "2026-08-18",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/journey-canvas/configure-journey-canvas"
         },
         {
           "title": "CJA Report API date trended guide",
@@ -425,38 +419,38 @@
           "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
         },
         {
-          "title": "LLM Optimizer integration",
-          "description": "The LLM Optimizer inbound integration enables you to ingest LLM Optimizer data into Customer Journey Analytics for further analysis.",
+          "title": "Brand Visibility integration",
+          "description": "The Brand Visibility inbound integration enables you to ingest Brand Visibility data into Customer Journey Analytics for further analysis.",
           "date": "2026-07-28",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv/bv#inbound-integration"
         },
         {
           "title": "CX Enterprise Coworker: Validate your data when migrating from Adobe Analytics to Customer Journey Analytics",
           "description": "A new skill in CX Enterprise Coworker allows you to validate the data from your Customer Journey Analytics implementation against the data from your existing Adobe Analytics implementation. This skill automatically compares each dimension, metric, and trend individually as needed. It can also…",
           "date": "2026-07-24",
-          "url": "https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/data-validation-aa-cja"
+          "url": "https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/data-validation-aa-cja"
         },
         {
           "title": "Connections Usage interface update",
           "description": "In the Usage interface when managing connections, you can now see usage details for each individual module, such as Customer Journey Analytics or Customer Journey Analytics B2B Edition. Additionally, you can now break down usage reporting for each of the modules by month.",
           "date": "2026-07-23",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/manage-connections#usage"
         },
         {
           "title": "CX Enterprise Coworker: Analyze Customer Journey Analytics data",
-          "description": "Adobe CX Enterprise Coworker Chat can now perform advanced data analysis that was previously possible only in Analysis Workspace. Coworker Chat accesses data from your Customer Journey Analytics data views, allowing you to explore that data and get answers to natural-language prompts.For more…",
+          "description": "Adobe CX Enterprise Coworker Chat can now perform advanced data analysis that was previously possible only in Analysis Workspace. Coworker Chat accesses data from your Customer Journey Analytics data views, allowing you to explore that data and get answers to natural-language prompts. For more…",
           "date": "2026-07-23",
-          "url": "https://experienceleague.adobe.com/en/docs/cx-enterprise-coworker/content/chat/analytics-chat"
+          "url": "https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-chat"
         },
         {
           "title": "Sub-event analysis",
           "description": "Sub-event analysis lets you analyze data at a level more granular than the event level. Instead of filtering on entire events, you can segment on individual containers within an event. For example, you can segment on a specific product category without including all other products purchased in the…",
           "date": "2026-07-21",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/segments/sub-event"
         },
         {
           "title": "B2B Edition: Support for ad hoc and relational datasets",
-          "description": "Ad hoc and relational datasets are now also supported in account-based connections in Customer Journey Analytics B2B Edition.(Documentation link to follow.)",
+          "description": "Ad hoc and relational datasets are now also supported in account-based connections in Customer Journey Analytics B2B Edition. (Documentation link to follow.)",
           "date": "2026-07-20",
           "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
         },
@@ -464,49 +458,43 @@
           "title": "Inline classifications",
           "description": "Inline classifications enable you to rename or combine rows in a freeform table. And to create a derived field from the modified rows in a table.",
           "date": "2026-07-20",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/freeform-table/column-row-settings/table-settings#inline-classifications"
         },
         {
           "title": "Validate your data in AI Assistant",
-          "description": "You can use AI Assistant to validate the data quality of your Adobe Experience Platform datasets. Powered by Agent Orchestrator, the data validation capability can perform statistical and semantic validations on datasets, analyze dataset fields, identify data quality issues, and return natural langu",
+          "description": "You can use AI Assistant to validate the data quality of your Adobe Experience Platform datasets. Powered by Agent Orchestrator, the data validation capability can perform statistical and semantic validations on datasets, analyze dataset fields, identify data quality issues, and return natural…",
           "date": "2026-06-22",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "Data Mirror",
-          "description": "Data Mirror is an Experience Platform capability that enables row-level change ingestion (change data capture) from external data warehouse solutions (Snowflake, Azure Databricks, and Google BigQuery) into Customer Journey Analytics using relational schemas. It preserves data relationships, enforces",
-          "date": "2026-06-17",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/agents/data-validation"
         },
         {
           "title": "Content Analytics: Line visualization thumbnails and previews",
           "description": "Thumbnails and previews are now available for assets and experiences in line visualizations for Content Analytics.",
           "date": "2026-05-20",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/report"
+        },
+        {
+          "title": "Content Analytics support for native mobile app experiences",
+          "description": "Organizations can extend their content performance analysis to iOS and Android apps, capturing image assets and granular experience elements to understand which in-app content drives user engagement and business outcomes. Documentation is updated to describe the mobile channel capabilities and…",
+          "date": "2026-05-06",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/content-analytics"
+        },
+        {
+          "title": "MCP servers for Customer Journey Analytics",
+          "description": "The Analytics MCP (Model Context Protocol) servers allow you to connect a supported MCP client to Adobe Customer Journey Analytics. Once connected, your MCP client can invoke product-specific tools to retrieve data, run queries, or perform supported operations as part of an LLM or agentic workflow…",
+          "date": "2026-05-05",
+          "url": "https://developer.adobe.com/analytics-mcp/docs/"
         },
         {
           "title": "CJA API Postman Collections",
           "description": "A downloadable Postman collection is available for calling CJA API endpoints. For more information, see the analytics-cja-postman-collections Github repository.",
           "date": "2026-05-01",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "Content Analytics support for native mobile app experiences",
-          "description": "Organizations can extend their content performance analysis to iOS and Android apps, capturing image assets and granular experience elements to understand which in-app content drives user engagement and business outcomes. Insights are available for all Adobe Content Analytics customers.",
-          "date": "2026-04-30",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "MCP servers for Customer Journey Analytics",
-          "description": "The Analytics MCP (Model Context Protocol) servers allow you to connect a supported MCP client to Adobe Customer Journey Analytics. Once connected, your MCP client can invoke product-specific tools to retrieve data, run queries, or perform supported operations as part of an LLM or agentic workflow. ",
-          "date": "2026-04-29",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://github.com/AdobeDocs/analytics-cja-postman-collections"
         },
         {
           "title": "Italian language support",
-          "description": "The Italian locale (it-IT) is now supported in Analysis Workspace in Customer Journey Analytics. Customer Journey Analytics supports all languages that are supported in the Experience Platform UI, as described in Browser and language support for the Experience Platform UI. You can change your defaul",
+          "description": "The Italian locale (it-IT) is now supported in Analysis Workspace in Customer Journey Analytics. Customer Journey Analytics supports all languages that are supported in the Experience Platform UI, as described in Browser and language support for the Experience Platform UI. You can change your…",
           "date": "2026-04-08",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/experience-platform/landing/platform-ui/browser-language-support#language-support"
         },
         {
           "title": "Data validation in the Adobe Engineering Agent",
@@ -518,127 +506,415 @@
           "title": "Panel breakdown",
           "description": "The drop zone for a panel now offers the additional feature to break down (instead of segment) a panel based on a dimension.",
           "date": "2026-03-31",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/panels#break-down-a-panel"
         },
         {
           "title": "Data Insights Agent integration with Copilot",
-          "description": "The Data Insights Agent is now integrated with Microsoft Copilot, allowing you to interact with Customer Journey Analytics data using natural language prompts, directly within Microsoft tools, including Teams, Powerpoint, and more. For more information, see Adobe Marketing Agent for Microsoft 365 Co",
+          "description": "The Data Insights Agent is now integrated with Microsoft Copilot, allowing you to interact with Customer Journey Analytics data using natural language prompts, directly within Microsoft tools, including Teams, Powerpoint, and more. For more information, see Adobe Marketing Agent for Microsoft 365…",
           "date": "2026-03-26",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/agents/ama-ms"
+        },
+        {
+          "title": "Data Mirror",
+          "description": "Data Mirror is an Experience Platform capability that enables row-level change ingestion (change data capture) from external data warehouse solutions (Snowflake, Azure Databricks, and Google BigQuery) into Customer Journey Analytics using relational schemas. It preserves data relationships…",
+          "date": "2026-03-25",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-data-mirror/data-mirror"
         },
         {
           "title": "Fallout visualization improvements",
-          "description": "The Fallout visualization includes the following enhancements: For more information, see Configure a fallout visualization.",
+          "description": "The Fallout visualization includes the following enhancements: An improved drag-and-drop experience. Simply hover over a touchpoint and drag it to a new location within the visualization. Previously, you had to click the edit icon on the touchpoint before dragging it. Clearer language when…",
           "date": "2026-03-25",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/fallout/configuring-fallout"
         },
         {
           "title": "Hands-on tutorial for Analysis Workspace",
           "description": "A new hands-on tutorial is now available to guide new users through the basics of using panels, visualizations, and components in Analysis Workspace. For more information, see Customer Journey Analytics landing page.",
-          "date": "2026-03-17",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "Full table export improvements",
-          "description": "Full table export includes the following enhancements: Export creation and configuration enhancements Export management enhancements Calculated metric, segment, and dimension enhancements Administrative enhancements For more information, see the following resources:",
-          "date": "2026-03-10",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "date": "2026-03-18",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-b2c-overview/landing"
         },
         {
           "title": "Report Builder: Administrator visibility to all scheduled workbooks",
-          "description": "The Report Builder Excel Add-in includes a new filter option that allows administrators to see all scheduled workbooks for a given org, regardless of who scheduled them. This filter option is available only for Analytics administrators. It is available on both the Workbook tab and the Legacy tab whe",
-          "date": "2026-03-09",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "description": "The Report Builder Excel Add-in includes a new filter option that allows administrators to see all scheduled workbooks for a given org, regardless of who scheduled them. This filter option is available only for Analytics administrators. It is available on both the Workbook tab and the Legacy tab…",
+          "date": "2026-03-10",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-reportbuilder/manage-schedules-reportbuilder"
         },
         {
           "title": "Update to the Approximate Count Distinct function",
-          "description": "The HLL probabilistic algorithm used in the Approximate Count Distinct function will soon be updated. The resulting output for numbers utilizing this function might change slightly from historical numbers, as follows: For more information about the Approximate Count Distinct function, see Approximat",
-          "date": "2026-03-09",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
-        },
-        {
-          "title": "Content Analytics: Bar visualization thumbnails and previews",
-          "description": "Thumbnails and previews are available for assets and experiences in bar (stacked) and horizontal bar (stacked) visualizations for Content Analytics.",
-          "date": "2026-03-08",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "description": "The HLL probabilistic algorithm used in the Approximate Count Distinct function will soon be updated. The resulting output for numbers utilizing this function might change slightly from historical numbers, as follows: When counting very small amounts of unique values, the results will be improved…",
+          "date": "2026-03-10",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/cja-calcmetrics/cm-adv-functions#approximate-count-distinct"
         },
         {
           "title": "Datasets preview redesign in Connections",
           "description": "When you add or edit datasets in a person-based connection, the experience to preview data is improved. For stitching enabled datasets, additional stitching metrics and information on bad ids are available.",
-          "date": "2026-03-05",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "date": "2026-03-06",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#add-datasets"
         },
         {
-          "title": "Include multiple dimension columns in a freeform table",
-          "description": "You can now include up to 5 dimension columns in a freeform table, allowing you to view multiple dimension items side by side. Each row of dimension items behaves like a single concatenated dimension item. You can apply filters, sorting, breakdowns, and more to freeform tables with multiple dimensio",
-          "date": "2026-03-03",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "title": "Multi-column API sorting",
+          "description": "Sort multiple dimension and metric objects in an API request. Mix dimensions and metrics in the same sort definition. Learn more",
+          "date": "2026-03",
+          "url": "https://developer.adobe.com/cja-apis/docs/endpoints/reporting/multidim#multi-column-sorting"
         },
         {
-          "title": "Sort tables by multiple columns",
-          "description": "You can now sort the data of a freeform table by multiple columns in Analysis Workspace, whether they are dimensions or metrics. When you sort data for multiple columns, data is sorted according to the priority you assign to each column. Priority numbering is displayed next to the sort icon. For mor",
-          "date": "2026-03-03",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "title": "Multiple dimension API reporting",
+          "description": "Report multiple dimensions in a single API request and perform dimension-level searches. Learn more",
+          "date": "2026-03",
+          "url": "https://developer.adobe.com/cja-apis/docs/endpoints/reporting/multidim"
+        },
+        {
+          "title": "Full table export improvements",
+          "description": "Full table export includes the following enhancements: Export creation and configuration enhancements Create an export from the Exports page. Previously, you could only create an export from Analysis Workspace by right-clicking the table. Add a new account or location when creating an export…",
+          "date": "2026-02-25",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/export/export-cloud"
+        },
+        {
+          "title": "Content Analytics: Bar visualization thumbnails and previews",
+          "description": "Thumbnails and previews are available for assets and experiences in bar (stacked) and horizontal bar (stacked) visualizations for Content Analytics.",
+          "date": "2026-02-23",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/report"
         },
         {
           "title": "Content Analytics: Scatter visualization thumbnails and previews",
           "description": "Thumbnails and previews are available for assets and experiences in scatter visualizations for Content Analytics.",
-          "date": "2026-03-01",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "date": "2026-02-17",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/report"
         },
         {
-          "title": "Combine report suites from multiple IMS orgsNote:",
-          "description": "Combine report suites from multiple IMS orgsYou can use the Analytics Source Connector to combine report suites from multiple IMS orgs. This cross-IMS data mapping feature allows organzations to have a combined view of their customer data, even when that customer data is spread across multiple IMS o",
-          "date": "2026-02-11",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "title": "Combine report suites from multiple IMS orgs",
+          "description": "You can use the Analytics Source Connector to combine report suites from multiple IMS orgs. This cross-IMS data mapping feature allows organzations to have a combined view of their customer data, even when that customer data is spread across multiple IMS organizations. Note: This configuration is…",
+          "date": "2026-02-12",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/compare-aa-cja/cja-aa-comparison/mapping-data-ims-orgs"
         },
         {
           "title": "Header overrides",
           "description": "You can specify a header name and secret header value in Content Analytics. This header overrides configuration ensures that Content Analytics sends custom HTTP headers to bypass any bot detection or gate traffic technologies you have implemented.",
-          "date": "2026-02-01",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "date": "2026-02-02",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/guided#header-overrides"
         },
         {
-          "title": "Data storytelling: Generate slide presentations from Workspace reports",
-          "description": "You can now automatically generate a slide presentation (in .pptx format) that is based on an Analysis Workspace report. Workspace detects key insights in your report and converts them into stakeholder-ready slides. This feature reduces the time and effort required to surface findings, build executi",
-          "date": "2026-01-27",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "title": "Include multiple dimension columns in a freeform table",
+          "description": "You can now include up to 5 dimension columns in a freeform table, allowing you to view multiple dimension items side by side. Each row of dimension items behaves like a single concatenated dimension item. You can apply filters, sorting, breakdowns, and more to freeform tables with multiple…",
+          "date": "2026-01-28",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/freeform-table/freeform-table-multidimensions"
         },
         {
-          "title": "Analyze audiences from Experience Platform Profile datasets in Customer Journey Analytics",
-          "description": "You can now ingest audience membership data from Experience Platform Profile datasets into a Customer Journey Analytics connection. Audiences become available as new dimensions for use in Analysis Workspace. This is made possible through a new capability in Customer Journey Analytics to ingest XDM o",
-          "date": "2026-01-26",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "title": "Sort tables by multiple columns",
+          "description": "You can now sort the data of a freeform table by multiple columns in Analysis Workspace, whether they are dimensions or metrics. When you sort data for multiple columns, data is sorted according to the priority you assign to each column. Priority numbering is displayed next to the sort icon. For…",
+          "date": "2026-01-28",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/freeform-table/filter-and-sort"
         },
         {
           "title": "Analytics source connector: Search report suites in Experience Platform",
           "description": "If you do have a high number of report suites you can now search for the report suite you want to connect to within the Analytics Source Connector dataflow workflow.",
-          "date": "2025-10-29",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "date": "2025-10-30",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-data-ingestion/ingest-use-guides/analytics#set-up-an-adobe-analytics-source-connector"
         },
         {
           "title": "Streaming media services: Support schedule data",
-          "description": "You can now upload scheduled data of past live Streaming Media content to more easily and accurately track viewership. The following are examples of live content that are supported with schedule data upload: Uploading schedule data allows you to track viewership data for individual programs that ran",
+          "description": "You can now upload schedule data of past live Streaming Media content to more easily and accurately track viewership. The following are examples of live content that are supported with schedule data upload: FAST (Free Ad Supported TV) platforms Local streams Live sports Uploading schedule data…",
+          "date": "2025-10-29",
+          "url": "https://experienceleague.adobe.com/en/docs/media-analytics/using/media-use-cases/track-schedule-data"
+        },
+        {
+          "title": "Stitching in connections",
+          "description": "The stitching process in Customer Journey Analytics is now more simple. Instead of duplicating a dataset and applying stitching on the duplicated dataset, stitching is now done on the ingestion of data into Customer Journey Analytics, which removes the requirement of duplicated datasets and…",
           "date": "2025-10-28",
-          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/use-stitching-ui"
+        },
+        {
+          "title": "Analyze audiences from Experience Platform Profile datasets in Customer Journey Analytics",
+          "description": "You can now ingest audience membership data from Experience Platform Profile datasets into a Customer Journey Analytics connection. Audiences become available as new dimensions for use in Analysis Workspace. This is made possible through a new capability in Customer Journey Analytics to ingest XDM…",
+          "date": "2025-10-22",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/audience-analysis/audience-analysis-overview"
+        },
+        {
+          "title": "Data storytelling: Generate slide presentations from Workspace reports",
+          "description": "You can now automatically generate a slide presentation (in .pptx format) that is based on an Analysis Workspace report. Workspace detects key insights in your report and converts them into stakeholder-ready slides. This feature reduces the time and effort required to surface findings, build…",
+          "date": "2025-10-22",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/curate-share/generate-slides"
+        },
+        {
+          "title": "Filter criteria included in line visualizations and sparklines",
+          "description": "Any search filter criteria that you apply to a freeform table filter is now always included in sparklines. In addition, you can include search filter criteria in any connected line visualization. You can configure line visualizations to include search filter criteria by selecting the sparkline in…",
+          "date": "2025-10-15",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/freeform-table/freeform-table-trended-data"
+        },
+        {
+          "title": "Streaming Media: Updated XDM fields for collecting Streaming Media data into Adobe Experience Platform",
+          "description": "When collecting Streaming Media data into Adobe Experience Platform, the XDM field paths shown under the heading of “XDM Field Path” of the Streaming Media parameters documentation should no longer be used. Instead, customers who implemented the Analytics source connector to collect Streaming Media…",
+          "date": "2025-10",
+          "url": "https://experienceleague.adobe.com/en/docs/media-analytics/using/implementation/variables/audio-video-parameters"
+        },
+        {
+          "title": "Lookup keys limit increased up to 1 billion",
+          "description": "The maximum number of unique keys for a lookup dataset is now up to 1 billion, depending on your Customer Journey Analytics entitlement. Previously, the maximum number was 10 million for all entitlements. For more information, see Guardrails.",
+          "date": "2025-09-25",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/guardrails"
+        },
+        {
+          "title": "Support for data mirror",
+          "description": "With support for model-based schemas and change data capture (CDC) functionality for specific source connectors in Experience Platform, Customer Journey Analytics will be able to support data mirror functionality of data warehouse solutions like Snowflake, Azure Databricks, and Google BigQuery…",
+          "date": "2025-09-24",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-data-mirror/data-mirror"
+        },
+        {
+          "title": "Support for ad hoc and relational schemas",
+          "description": "Ad hoc and relational schemas are used in data ingestion and data mirror workflows for Experience Platform.",
+          "date": "2025-09-23",
+          "url": "https://experienceleague.adobe.com/en/docs/experience-platform/xdm/tutorials/ad-hoc"
         },
         {
           "title": "Real-time reporting",
           "description": "Real-time reporting in Customer Journey Analytics displays and updates data and visualizations within one or more panels in Analysis Workspace in real time.",
-          "date": "2025-10-21",
+          "date": "2025-09-18",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/real-time-reporting/real-time"
+        },
+        {
+          "title": "Improvements when migrating projects and components to Customer Journey Analytics",
+          "description": "The following improvements are now available when migrating projects and components from Adobe Analytics to Customer Journey Analytics: Migrate multiple projects at one time. You can migrate up to 20 projects at one time. Previously, you could migrate only one project at a time. Update mappings for…",
+          "date": "2025-09-15",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/component-migration/component-migration"
+        },
+        {
+          "title": "Updates to the Usage interface",
+          "description": "The Usage interface now adds information about core data volume and average row size. For more information, see Manage connections.",
+          "date": "2025-09-04",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/manage-connections#usage"
+        },
+        {
+          "title": "Extending lookup keys limit",
+          "description": "Depending on your Customer Journey Analytics package, you can now have up to a maximum of 1 billion unique keys in a lookup dataset. For more information, see Data transfer limits in the Customer Journey Analytics Guardrails documentation.",
+          "date": "2025-08-29",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/guardrails#data-transfer-limits"
+        },
+        {
+          "title": "Projects downloaded as PDFs are downloaded to your workstation",
+          "description": "When downloading a project as a PDF, the PDF is downloaded to the downloads folder on your workstation. Previously, downloading a project as a PDF launched the PDF in a new browser tab with a unique URL. For more information, see Download projects and data.",
+          "date": "2025-08-25",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/export/download-send"
+        },
+        {
+          "title": "B2B templates",
+          "description": "If you license the Customer Journey Analytics B2B Edition, the following additional B2B templates are now available from the Adobe templates UI: B2B Account Engagement Overview B2B Opportunity Engagement Overview B2B Buying Group Activity For more information, see B2B templates in Use templates.",
+          "date": "2025-08-15",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/templates/use-templates#b2b-templates"
+        },
+        {
+          "title": "Map visualization",
+          "description": "The map visualization is a visualization in Analysis Workspace that allows you to build a visual map of any metric (including calculated metrics). It is useful for identifying and comparing metric data across different geographic regions. Previously, the map visualization was available only in…",
+          "date": "2025-08-13",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/map"
+        },
+        {
+          "title": "Derived fields - Date Math function",
+          "description": "The Date Math derived field function provides the ability to return the difference between two Date or Date-time fields.",
+          "date": "2025-08-04",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/derived-fields#date-math"
+        },
+        {
+          "title": "Derived Fields - Depth Function",
+          "description": "The Depth derived field function provides the ability to return the depth of a field, similar to what is possible with the out-of-the-box standard Event Depth dimension.",
+          "date": "2025-08-04",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/derived-fields#depth"
+        },
+        {
+          "title": "Derived fields - Typecast function",
+          "description": "The Typecast derived field function provides the ability to change a field type on the fly and to make the field available for additional transformations within Customer Journey Analytics.",
+          "date": "2025-08-04",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/derived-fields#typecast"
+        },
+        {
+          "title": "Create metrics and dimensions based on user-defined map fields from the Platform schema",
+          "description": "User-defined map fields that you define in your Experience Platform schema are now available for use in Customer Journey Analytics. You can use the following map fields when creating metrics and dimensions in Customer Journey Analytics: String to String String to Integer For more information, see…",
+          "date": "2025-08",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/overview"
+        },
+        {
+          "title": "Deleted projects are immediately unavailable by URL and are deleted from scheduled deliveries",
+          "description": "Projects that are deleted are immediately deleted from scheduled deliveries and are no longer accessible by their URL. Previously, projects were included in scheduled deliveries and could be accessed with their URL for 60 days after being deleted. For more information about deleting projects, see…",
+          "date": "2025-08",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/build-workspace-project/freeform-overview"
+        },
+        {
+          "title": "Support for Chrome pre-rendering",
+          "description": "Control how data collection libraries behave when Chrome pre-renders a page. (Documentation link to follow)",
+          "date": "2025-07-31",
           "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
         },
         {
-          "title": "Filter criteria included in line visualizations and sparklines",
-          "description": "Any search filter criteria that you apply to a freeform table filter is now always included in sparklines. In addition, you can include search filter criteria in any connected line visualization. You can configure line visualizations to include search filter criteria by selecting the sparkline in th",
-          "date": "2025-10-14",
+          "title": "Add and view comments in Analysis Workspace projects",
+          "description": "A new commenting feature in Analysis Workspace allows you to share insights and ask questions within the context of an Analysis Workspace project. This can streamline discussions about the data, keeping conversations within the context of the data that is being discussed. You can Comment on any…",
+          "date": "2025-06-25",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/build-workspace-project/comment-projects"
+        },
+        {
+          "title": "Support for secure cloud destinations in Report Builder",
+          "description": "You can now export reports from Report Builder to the following cloud storage destinations: Amazon S3 Role ARN Google Cloud Platform Azure SAS Azure RBAC Previously, you could share workbooks to other users via email, but you could not export reports from Report Builder to cloud destinations. For…",
+          "date": "2025-06-19",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-reportbuilder/report-builder-export"
+        },
+        {
+          "title": "Connection map",
+          "description": "A new connection map interface is available to visually display your connection configuration.",
+          "date": "2025-06-18",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#connection-map"
+        },
+        {
+          "title": "Customer Journey Analytics B2B Edition",
+          "description": "Customer Journey Analytics B2B Edition helps B2B companies align their marketing, sales, and product teams by providing actionable account insights that drive revenue growth. With the account placed at the center of the data model, all analysis focuses on the account journey. Adding a new layer of…",
+          "date": "2025-06-18",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition"
+        },
+        {
+          "title": "Modified attribution model dialog",
+          "description": "You can now define the container and time period separately in the attribution model dialog.",
+          "date": "2025-06-18",
           "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
         },
         {
-          "title": "Support for data mirror",
-          "description": "With support for model-based schemas and change data capture (CDC) functionality for specific source connectors in Experience Platform, Customer Journey Analytics will be able to support data mirror functionality of data warehouse solutions like Snowflake, Azure Databricks, and Google BigQuery. Cont",
-          "date": "2025-09-23",
+          "title": "New preview experience",
+          "description": "The preview panel, that is used when you create a segment or configure the settings of a data view, now uses a horizontal bar visualization instead of a donut visualisation.",
+          "date": "2025-06-18",
           "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+        },
+        {
+          "title": "Analysis Workspace left panel no longer opens and closes on hover",
+          "description": "The left panel in Analysis Workspace is used to add things like components, panels, and visualizations to your project. The option to temporarily open the left panel by hovering over one of the icons on the far left is no longer available. Instead, simply click one of these icons to keep the panel…",
+          "date": "2025-06-02",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+        },
+        {
+          "title": "Dimension format defaults to 2 for Double type dimensions",
+          "description": "For schemas with Double data types, the dimension format now defaults to 2 decimal places. You can change this number to 0 through 5 decimal places. Previously, the format defaulted to 0 decimal places. This means that if you are using double-type dimensions in your Analysis Workspace reports, no…",
+          "date": "2025-05-29",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/format"
+        },
+        {
+          "title": "Data Insights Agent",
+          "description": "The Data Insights Agent, part of the AI Assistant in Customer Journey Analytics, is a generative AI conversation agent. It uses components from your data view and your actual data to quickly and efficiently answer data-centric questions by building relevant visualizations in Analysis Workspace…",
+          "date": "2025-05-28",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-b2c-overview/data-analysis-ai"
+        },
+        {
+          "title": "Disable the manifest file when exporting full tables",
+          "description": "Will allow you to disable the manifest file that is included by default when exporting full tables from Analysis Workspace. Learn more",
+          "date": "2025-05-20",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/export/export-cloud"
+        },
+        {
+          "title": "Event Depth dimension",
+          "description": "A new Event Depth dimension was added to the list of required standard components for a data view.",
+          "date": "2025-05-08",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-reference#required-standard-components"
+        },
+        {
+          "title": "Increase in full table export limits",
+          "description": "Adobe increased the number of columns you can use with full table export from 5 dimensions and 5 metrics to 10 dimensions and 10 metrics. This applies to all Customer Journey Analytics tiers. There is no change in the entitlements for the number of rows which can be exported.",
+          "date": "2025-04-30",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/export/export-cloud#comparison-of-full-table-export-in-customer-journey-analytics-to-data-warehouse-in-adobe-analytics"
+        },
+        {
+          "title": "Shared metrics and dimensions across data views",
+          "description": "Allows you to apply dimension and metric settings across multiple data views. Changes made to a shared dimension or metric apply to all instances of that dimension or metric across all applicable data views. This interface allows Customer Journey Analytics admins to more easily manage components…",
+          "date": "2025-04-30",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/shared-metrics-dimensions/smd-overview"
+        },
+        {
+          "title": "Stitching: Retrieve persistent and transient IDs from XDM IdentityMap",
+          "description": "This feature provides support for using identities stored in the XDM identityMap in the stitching process. The identityMap can be used for the persistent or transient ID for field-based stitching and can be used for the persistent ID for graph-based stitching. You can use either a specific…",
+          "date": "2025-04-28",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/fbs#identitymap"
+        },
+        {
+          "title": "Updated XDM fields for collecting Streaming Media data into Adobe Experience Platform",
+          "description": "When collecting Streaming Media data into Adobe Experience Platform, the XDM field paths shown under the heading of “XDM Field Path” of the Streaming Media parameters documentation should no longer be used. These field paths are found on the following pages and are marked as “Deprecated”: Audio and…",
+          "date": "2025-04-22",
+          "url": "https://experienceleague.adobe.com/en/docs/media-analytics/using/implementation/variables/audio-video-parameters"
+        },
+        {
+          "title": "Terminology change: “Filters” to “Segments”",
+          "description": "Previously, Adobe Customer Journey Analytics referred to segments as “filters”. This terminology has now been brought in line with Adobe Analytics. “Filters” are now called “segments”. (Obviously, search filters are still called “filters”.) The UI and documentation have been updated.",
+          "date": "2025-04-16",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest"
+        },
+        {
+          "title": "Media Collection: Adobe Source Connector updates for new Media Reporting XDM",
+          "description": "The Analytics Source Connector automatically maps streaming media data in Adobe Analytics to the same fields used by the Web SDK. Previously, data was mapped to both the old and new locations, but only the new location will be used in the future. Learn more",
+          "date": "2025-03-31",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics/implementation/aep-edge/xdm-var-mapping"
+        },
+        {
+          "title": "Adobe Content Analytics",
+          "description": "Adobe Content Analytics allows you to quickly and easily investigate large volumes of content data to uncover trends, spot anomalies, identify content fatigue, and gain insights from content exposure. Out of the box, you can save time with pre-built reporting templates and new features like Asset…",
+          "date": "2025-03-27",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/content-analytics"
+        },
+        {
+          "title": "Updates to “No Value” line item on numeric dimensions",
+          "description": "For numeric dimensions, this update lets you Use the “No Value” dimension item in a segment. Perform a breakdown in a report on the “No Value” line item. Learn more",
+          "date": "2025-03-27",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/no-value-options#numeric"
+        },
+        {
+          "title": "Customer Journey Analytics upgrade guide",
+          "description": "Lets you generate a step-by-step guide for upgrading from Adobe Analytics to Customer Journey Analytics. This guide is tailored to your organization and takes into consideration your current Adobe Analytics environment, your intended uses for Customer Journey Analytics, and any time-saving…",
+          "date": "2025-03-11",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/compare-aa-cja/upgrade-to-cja/cja-upgrade-recommendations#upgrade-process"
+        },
+        {
+          "title": "Product Usage template",
+          "description": "A new Workspace template allows you to view how the Customer Journey Analytics product is used within your organization. Learn more.",
+          "date": "2025-03-05",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/templates/use-templates"
+        },
+        {
+          "title": "Templates in Analysis Workspace",
+          "description": "Templates are now available in Customer Journey Analytics. Pre-built templates: A large selection of pre-built templates are available. You can use these templates to gain quick insights into the most common reporting scenarios. Pre-built templates can be used as they are. Or, they can be used as a…",
+          "date": "2025-01-30",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/templates/use-templates"
+        },
+        {
+          "title": "BI Extension - expanded support",
+          "description": "The Customer Journey Analytics BI extension now supports Looker, Jupyter Notebook and R Studio.",
+          "date": "2025-01-24",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-usecases/data-views/bi-extension/bi-extension-usecases"
+        },
+        {
+          "title": "Add guided analyses to projects from within Guided Analysis",
+          "description": "Lets you add guided analyses to Workspace projects from within Guided Analysis. You can also add guided analyses directly in Analysis Workspace. Learn more",
+          "date": "2025-01-22",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/guided-analysis/overview"
+        },
+        {
+          "title": "Intelligent Captions v2",
+          "description": "Intelligent captions are now supported for the following visualizations: Multi-line, Bar, Horizontal bar, Donut, Area, Flow, and Fallout. You can select to show all intelligent captions at once in an expanded view, or you can show individual intelligent captions in a one-by-one view. Learn more",
+          "date": "2025-01-22",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/intelligent-captions"
+        },
+        {
+          "title": "API for migrating Adobe Analytics projects and any included components to Customer Journey Analytics",
+          "description": "An API is now available for migrating your Adobe Analytics projects and included components to Customer Journey Analytics. Previously, project and component migration was available only through the user interface. Learn more. Select CJA Migration APIs from the drop-down menu.",
+          "date": "2025-01-15",
+          "url": "https://adobedocs.github.io/analytics-2.0-apis/?urls.primaryName=CJA%20Migration%20APIs"
+        },
+        {
+          "title": "Updated Connections Usage experience",
+          "description": "The Usage tab in Connection now provides enhanced visualizations for these types of reportable rows: core, ingested and historical data. You can also view and break down the usage data by connection, dataset, sandbox, or tag. Learn more",
+          "date": "2025-01-15",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/manage-connections#connections-usage"
+        },
+        {
+          "title": "Use custom templates from Customer Journey Analytics on the Reports page in Journey Optimizer",
+          "description": "You can now customize the new reporting interface in Adobe Journey Optimizer by creating or editing a template in Customer Journey Analytics, then saving the template to be used on the Reports page in Journey Optimizer. Previously, the new reporting interface in Adobe Journey Optimizer couldn’t be…",
+          "date": "2025-01-15",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/templates/create-templates"
+        },
+        {
+          "title": "Product usage",
+          "description": "See how your organization uses Customer Journey Analytics. Enabling this feature creates a dataset in Adobe Experience Platform that collects data when anyone in your organization uses Analysis Workspace. A connection and a data view are also automatically created, giving you access to dimensions…",
+          "date": "2024-10-23",
+          "url": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/tools/product-usage/usage-overview"
         }
       ]
     },
@@ -1245,9 +1521,621 @@
           "description": "Session Replay now supports per-URL masking rules. You can override the default masking level for specific pages using glob patterns — e.g. apply Conservative masking to /checkout/** while keeping Light masking everywhere else — without changing global settings.",
           "date": "2026-04-24",
           "url": "https://amplitude.com/releases/page-level-url-masking-for-session-replay"
+        },
+        {
+          "title": "Property Category",
+          "description": "What it is: Events in Amplitude have supported categories for some time, grouping taxonomy items into clusters like Onboarding, Checkout, or Marketing. That same support now extends to event and user properties. A sortable, filterable category column appears on both the Event Properties and User…",
+          "date": "2026-04-17",
+          "url": "https://amplitude.com/releases/property-category"
+        },
+        {
+          "title": "Feature Flag and Experiment targeting based on First Seen Timestamp",
+          "description": "What it is: Remote evaluation for flags and experiments now includes a built-in \"First Seen\" user property, pulled from the amp ID table at evaluation time. Flags and experiments can target on this value directly, bypassing the cohort membership update cycle that makes new-user targeting…",
+          "date": "2026-04-16",
+          "url": "https://amplitude.com/releases/feature-flag-and-experiment-targeting-based-on-first-seen-timestamp"
+        },
+        {
+          "title": "Replay Insights",
+          "description": "Replay Insights uses AI to scan your replays at scale and surface a bird's-eye view of what's happening across your entire product",
+          "date": "2026-04-15",
+          "url": "https://amplitude.com/releases/replay-insights"
+        },
+        {
+          "title": "Bookmarkable Session Replays",
+          "description": "What it is: Bookmarking flags a replay so you can find it again later. All bookmarked replays appear in a card grid on the Introspection dashboard, organized by thumbnail, session date and time, and user ID. Bookmarked replays are also protected from auto-deletion, staying available even as others…",
+          "date": "2026-04-14",
+          "url": "https://amplitude.com/releases/bookmarkable-session-replays"
+        },
+        {
+          "title": "Web Experiment: Mobile Simulator",
+          "description": "Preview web experiments in mobile aspect ratios",
+          "date": "2026-04-10",
+          "url": "https://amplitude.com/releases/web-experiment-mobile-simulator-beta"
+        },
+        {
+          "title": "Session Replay Sentiment Filter",
+          "description": "Find frustrating or positive sessions in seconds. Sentiment filtering is now built directly into the Session Replay list.",
+          "date": "2026-04-09",
+          "url": "https://amplitude.com/releases/session-replay-sentiment-filter"
+        },
+        {
+          "title": "Event Time now available in Derived Properties",
+          "description": "Customers can now use Event Time as a selectable property when building Derived Properties. This means you can create derived properties like registration date - Event Time to compute things like \"days since registration\".",
+          "date": "2026-04-08",
+          "url": "https://amplitude.com/releases/event-time-now-available-in-derived-properties"
+        },
+        {
+          "title": "Snapchat Ads Cohort Sync Integration released in EU",
+          "description": "What it is: Snapchat Ads is now available as a destination in the EU integration catalog. EU customers can connect their Amplitude project to Snapchat Ads and export cohorts for audience targeting. The integration has been live for US customers for a while; EU customers can now use it too. Where…",
+          "date": "2026-04-06",
+          "url": "https://amplitude.com/releases/snapchat-ads-cohort-sync-integration-released-in-eu"
+        },
+        {
+          "title": "AI Feedback Ingestion API",
+          "description": "Send feedback from NPS tools, surveys, review sites, and custom queues into AI Feedback for analysis alongside everything else.",
+          "date": "2026-04-03",
+          "url": "https://amplitude.com/releases/ai-feedback-ingestion-api-bring-your-own-feedback-sources-into-ai-feedback"
+        },
+        {
+          "title": "Guides and Surveys showing up in cohort page's Used by tab",
+          "description": "What it is: The \"Used by\" tab on the Cohorts page shows which assets reference a given cohort, including charts, other cohorts, experiments, and flags. Guides and Surveys now appear in that list as well. Previously, those asset types weren't included, leaving the dependency picture incomplete…",
+          "date": "2026-04-03",
+          "url": "https://amplitude.com/releases/guides-and-surveys-showing-up-in-cohort-page-used-by-tab"
+        },
+        {
+          "title": "Advanced Channel Classifier Template",
+          "description": "Every new Amplitude org and project now gets a GA4-aligned default channel classifier automatically — no manual setup required.",
+          "date": "2026-03-31",
+          "url": "https://amplitude.com/releases/advanced-channel-classifier-template"
+        },
+        {
+          "title": "Edit guide and survey positions without leaving Preview mode",
+          "description": "What it is: The Guide Preview now includes an Edit button. Click it to adjust form factor options like position and layout, then save to see changes reflected in both the Preview and the Dashboard right away. Previously, making these edits required switching to Change Target mode and reopening…",
+          "date": "2026-03-30",
+          "url": "https://amplitude.com/releases/edit-guide-and-survey-positions-without-leaving-preview-mode"
+        },
+        {
+          "title": "Mutual Exclusivity",
+          "description": "What it is: Grouping guides and surveys into a mutual exclusivity set ensures each end-user sees at most one from the group. The primary use case is platform-specific announcements: create a version for iOS and another for Android, add both to the group, and users see only the version that matches…",
+          "date": "2026-03-26",
+          "url": "https://amplitude.com/releases/mutual-exclusivity"
+        },
+        {
+          "title": "Even More External MCP Tools, Agent Skills, and the MCP App!!",
+          "description": "We've shipped a ton of new tools, skills, and the app over the last few weeks in MCP. There are new MCP tools for Session Replays, Agent Analytics, Feature Flags, and Web Vitals (via Autocapture data) that massively expand the set of analysis possible; an open-source skills repository with…",
+          "date": "2026-03-25",
+          "url": "https://amplitude.com/releases/even-more-external-mcp-tools-agent-skills-and-the-mcp-app"
+        },
+        {
+          "title": "Improvements to Distributions",
+          "description": "All distributions should be able to be normalized with added normalization, PDF, and CDF features to make amplitude histograms comparable and more data advanced.",
+          "date": "2026-03-25",
+          "url": "https://amplitude.com/releases/improvements-to-distributions"
+        },
+        {
+          "title": "New Filters for List Session Replays",
+          "description": "What it is: Two new filters are now available on the List Session Replays API endpoint. 'amplitude_id' (integer) returns replays tied to a specific Amplitude user ID. 'replay_id' accepts up to 100 IDs in 'device_id/session_id' format and fetches those sessions directly, bypassing pagination. The…",
+          "date": "2026-03-25",
+          "url": "https://amplitude.com/releases/new-filters-for-list-session-replays"
+        },
+        {
+          "title": "Multi-action CTA's for Guides and Surveys",
+          "description": "Buttons can now execute multiple actions in sequence, allowing users to chain actions together like navigating to a URL, clicking an element on that page, and then advancing to the next step.",
+          "date": "2026-03-24",
+          "url": "https://amplitude.com/releases/multi-action-ctas-for-guides-and-surveys"
+        },
+        {
+          "title": "Global Agent Audit Tab",
+          "description": "See all Global Agent activity across your organization in one table, directly in AI Controls.",
+          "date": "2026-03-20",
+          "url": "https://amplitude.com/releases/global-agent-audit-tab"
+        },
+        {
+          "title": "Bing Ads Source Ingestion",
+          "description": "Marketers can now import Bing ads campaign data into Amplitude to analyze spend and performance alongside product behavior.",
+          "date": "2026-03-16",
+          "url": "https://amplitude.com/releases/bing-ads-source-ingestion"
+        },
+        {
+          "title": "Persisting Table Filter in URL & Persisting Collapsed Card State in Experiment/Flags UI",
+          "description": "Persisting experiment table filters in the URL and persisting collapsed/expanded state in Experiment/Flag views' cards.",
+          "date": "2026-03-16",
+          "url": "https://amplitude.com/releases/persisting-table-filter-in-url-persisting-collapsed-card-state-in-experiment-flags-ui"
+        },
+        {
+          "title": "Targeting based on First Seen Timestamp",
+          "description": "Guides and Surveys now supports targeting new users based on their 'First Seen' timestamp, improving accuracy for new user sessions.",
+          "date": "2026-03-16",
+          "url": "https://amplitude.com/releases/targeting-based-on-first-seen-timestamp"
+        },
+        {
+          "title": "Strongly Typed Payloads",
+          "description": "What it is: Feature Flags and Experiments now support typed variant payloads, with three schema options depending on how much structure you need. Simple types (string, number, boolean) cover most cases. Array and object types handle more open-ended structures. For highly structured payloads, you…",
+          "date": "2026-03-13",
+          "url": "https://amplitude.com/releases/strongly-typed-payloads"
+        },
+        {
+          "title": "Transformed Properties Targeting in Experiment, Feature Flags, and Guides & Surveys",
+          "description": "You can now use transformed properties (defined in Govern / Taxonomy) directly in Experiment / Feature Flag and Guides & Surveys targeting, ensuring consistent definitions across Analytics and targeting.",
+          "date": "2026-03-13",
+          "url": "https://amplitude.com/releases/transformed-properties-targeting-in-experiment-feature-flags-and-guides-surveys"
+        },
+        {
+          "title": "Browser & Swift Unified SDK",
+          "description": "The Unified SDK provides a single entry point for all Amplitude features — including Analytics, Experiment, Session Replay, and Guides & Surveys (Browser Unified SDK only) — in one package, reducing instrumentation complexity and overhead for developers.",
+          "date": "2026-03-12",
+          "url": "https://amplitude.com/releases/browser-swift-unified-sdk"
+        },
+        {
+          "title": "Session Replay JSON Path Event Query",
+          "description": "Improvements to Session Replay allowing querying events using JSON path.",
+          "date": "2026-03-12",
+          "url": "https://amplitude.com/releases/session-replay-json-path-event-query"
+        },
+        {
+          "title": "Job Details Drawer (For BigQuery)",
+          "description": "The Job Details Drawer gives customers detailed visibility into the progress and status of their BigQuery data warehouse import jobs, including pipeline stage visualization, detailed record count breakdowns, job duration information, and error log downloads.",
+          "date": "2026-03-09",
+          "url": "https://amplitude.com/releases/job-details-drawer-for-bigquery"
+        },
+        {
+          "title": "Guides and Surveys - Slack Alerts",
+          "description": "Set up survey alerts to send survey responses directly to Slack channels",
+          "date": "2026-03-06",
+          "url": "https://amplitude.com/releases/guides-and-surveys-get-notified-on-survey-responses-directly-in-slack-with-alerts"
+        },
+        {
+          "title": "Session Replay MegaModal layout controls + DevTools-style Network tab",
+          "description": "Resizable panels in the Session Replay MegaModal and a new Chrome DevTools-style network details view to improve usability and debugging in Session Replay.",
+          "date": "2026-03-06",
+          "url": "https://amplitude.com/releases/session-replay-megamodal-layout-controls-devtools-style-network-tab"
+        },
+        {
+          "title": "Audit Logs",
+          "description": "Amplitude now provides a dedicated Audit Logs experience in Organization Settings, giving admins visibility into security-relevant activity across their account.",
+          "date": "2026-03-04",
+          "url": "https://amplitude.com/releases/audit-logs-v1"
+        },
+        {
+          "title": "Experiment Change Alerts Improvements",
+          "description": "Support Email as a destination. Only send slack messages when important changes happen that affect flag evaluation and not things like adding links. Include a description of what changed in the flag.",
+          "date": "2026-03-02",
+          "url": "https://amplitude.com/releases/experiment-change-alerts-improvements"
+        },
+        {
+          "title": "Organization and Project-level AI Context in External MCP Calls",
+          "description": "Organization and project-level AI context is now available in external MCP calls, allowing agents to fetch context set in the Amplitude AI Control Settings.",
+          "date": "2026-03-02",
+          "url": "https://amplitude.com/releases/organization-and-project-level-ai-context-in-external-mcp-calls"
+        },
+        {
+          "title": "Edit Dashboard and Notebook Tools for Global Agent and MCP",
+          "description": "Edit existing dashboards and notebooks",
+          "date": "2026-02-26",
+          "url": "https://amplitude.com/releases/edit-dashboard-and-notebook-tools-for-global-agent-and-mcp"
+        },
+        {
+          "title": "Experiment Evaluation Proxy 1.0.0",
+          "description": "Evaluation Proxy enables local evaluation across any platform with ultra-low latency. It supports universal local evaluation, exposure tracking, and improved scalability.",
+          "date": "2026-02-26",
+          "url": "https://amplitude.com/releases/experiment-evaluation-proxy-1-0-0"
+        },
+        {
+          "title": "N-Day LTV in Retention (Custom Revenue + Change Over Time)",
+          "description": "What it is: N-Day LTV brings cumulative revenue measurement to Retention Analysis, so you can track how much value a cohort generates across fixed day windows: Day 1, Day 7, Day 14, Day 30. To use it, set a start event, pick a revenue return event, and toggle N-Day LTV under the Return Event…",
+          "date": "2026-02-20",
+          "url": "https://amplitude.com/releases/n-day-ltv-in-retention-custom-revenue-change-over-time"
+        },
+        {
+          "title": "AI Feedback now integrates with Slack",
+          "description": "You can now connect any Slack channel as a feedback source in AI Feedback.",
+          "date": "2026-02-18",
+          "url": "https://amplitude.com/releases/ai-feedback-now-integrates-with-slack-for-all-customers"
+        },
+        {
+          "title": "URL Preview Feature Requirement Update",
+          "description": "Customers must send data using the correct SDK versions to see the URL preview feature.",
+          "date": "2026-02-17",
+          "url": "https://amplitude.com/releases/url-preview-feature-requirement-update"
+        },
+        {
+          "title": "AI Analytics Platform Launch",
+          "description": "Our platform is going AI-native with the launch of 3 incredible innovations: Global Agent, Specialized Agents, and MCP, transforming how users interact with product analytics.",
+          "date": "2026-02-16",
+          "url": "https://amplitude.com/releases/ai-analytics-platform-launch"
+        },
+        {
+          "title": "Feedback Agent",
+          "description": "A new agent that automatically surfaces top customer requests, bugs, complaints, and praises from feedback surveys, support tickets, and sales calls from your AI Feedback sources and pushes you async reports!",
+          "date": "2026-02-16",
+          "url": "https://amplitude.com/releases/feedback-agent"
+        },
+        {
+          "title": "Cross Project Snowflake Credentials Use & Management",
+          "description": "Users now have significantly more flexibility when connecting their Nth new Snowflake Data Warehouse Imports and Exports within their org by reusing and managing credentials across projects.",
+          "date": "2026-02-12",
+          "url": "https://amplitude.com/releases/cross-project-snowflake-credentials-use-management"
+        },
+        {
+          "title": "Duplicate Guides and Surveys across Platforms",
+          "description": "Capability to copy a guide or survey to a different platform (app) using the existing 'Duplicate' buttons which now trigger a platform selection modal.",
+          "date": "2026-02-12",
+          "url": "https://amplitude.com/releases/duplicate-guides-and-surveys-across-platforms"
+        },
+        {
+          "title": "GA Versions for the G&S iOS, Android, and React Native SDKs",
+          "description": "Released GA versions (v3.0.0) for the G&S iOS, Android, and React Native SDKs with a new safety feature and improved stability.",
+          "date": "2026-02-12",
+          "url": "https://amplitude.com/releases/ga-versions-for-the-gs-ios-android-and-react-native-sdks"
+        },
+        {
+          "title": "Gyrfalcon - BigQuery Import Migration to Temporal",
+          "description": "BigQuery Import has been fully migrated from Falcon's custom orchestration to Temporal workflows via Gyrfalcon - a new architecture delivering faster ingestion, lower costs, better observability, and an improved customer experience.",
+          "date": "2026-02-12",
+          "url": "https://amplitude.com/releases/gyrfalcon-bigquery-import-migration-to-temporal"
+        },
+        {
+          "title": "Stale Flag Management",
+          "description": "Feature flags and experiments are now automatically evaluated for staleness. Flags that have been fully rolled out or rolled back for 30 days are marked as stale, surfaced in the UI, and notify owners to take next steps. Stale dates can be updated, removed, or marked as permanent for long-lived…",
+          "date": "2026-02-11",
+          "url": "https://amplitude.com/releases/stale-flag-management"
+        },
+        {
+          "title": "Guides and Surveys: Adjust pin/embeds/tooltip position and offset options directly in your app",
+          "description": "Easily edit, preview, and 'save' customized positions, sizes, or offsets from the preview inside their app instead of on amplitude.com.",
+          "date": "2026-02-10",
+          "url": "https://amplitude.com/releases/gs-adjust-pin-embeds-tooltip-position-and-offset-options-directly-in-your-app"
+        },
+        {
+          "title": "Web Experiment: Inline editing + CSS unit selector",
+          "description": "A couple QoL improvements to the visual editor for web experiment, it now supports inline text editing and a CSS unit selector dropdown for certain attributes.",
+          "date": "2026-02-10",
+          "url": "https://amplitude.com/releases/web-experiment-inline-editing-css-unit-selector"
+        },
+        {
+          "title": "Syncs Table Improvements",
+          "description": "Previously, you could only sort on the table columns in the syncs table, limiting your visibility of the status of your syncs. Now, with several new filters and an added column, you can get easy glances at the status of your syncs.",
+          "date": "2026-02-09",
+          "url": "https://amplitude.com/releases/syncs-table-improvements"
+        },
+        {
+          "title": "Dashboard Agent Enhancements",
+          "description": "New features added to the Dashboard Agent including two separate deep dives, improved week-over-week difference analysis, and refined outbound notifications.",
+          "date": "2026-02-05",
+          "url": "https://amplitude.com/releases/dashboard-agent-enhancements"
+        },
+        {
+          "title": "Dashboard Agent Update",
+          "description": "We released a new and improved version of the Dashboard Agent with a comparison report that highlights how the current week’s takeaways have changed compared to the prior week, making metric trends easier to understand at a glance.",
+          "date": "2026-02-05",
+          "url": "https://amplitude.com/releases/dashboard-agent-update"
+        },
+        {
+          "title": "SR iOS Quality & Upload Config",
+          "description": "Added iOS Session Replay SDK controls to tune recording quality (trade visual fidelity for performance) and disable uploads over cellular.",
+          "date": "2026-02-05",
+          "url": "https://amplitude.com/releases/sr-ios-quality-upload-config"
+        },
+        {
+          "title": "Session Replay Quick Duration Filter",
+          "description": "A new duration filter that appears in the filter controls on both the Session Replay list page and the User Profile page, improving result relevance by hiding very short sessions.",
+          "date": "2026-02-04",
+          "url": "https://amplitude.com/releases/session-replay-quick-duration-filter"
+        },
+        {
+          "title": "Shareable Agents",
+          "description": "Users can now set existing agents as discoverable across the org so that others can see the insights and reports being generated.",
+          "date": "2026-02-03",
+          "url": "https://amplitude.com/releases/shareable-agents"
+        },
+        {
+          "title": "API Key Management GA Release",
+          "description": "API Key Management is now GA to all customers, regardless of plan, with a new Rotate function for legacy API key rotation.",
+          "date": "2026-01-30",
+          "url": "https://amplitude.com/releases/api-key-management-ga-release"
+        },
+        {
+          "title": "Guides and Surveys - Adjustable column widths for guides and surveys tables",
+          "description": "Tables used to be fixed width causing columns to be squished and hard to read as features were added. This is a quick, quality of life update for users so that tables can scale with our rapid feature development.",
+          "date": "2026-01-30",
+          "url": "https://amplitude.com/releases/gs-adjustable-column-widths-for-guides-and-surveys-tables"
+        },
+        {
+          "title": "Out-of-the-box Widgets",
+          "description": "Out-of-the-box Widgets let you add prebuilt elements like banners, CTAs, and messages directly from the Visual Editor",
+          "date": "2026-01-29",
+          "url": "https://amplitude.com/releases/out-of-the-box-widgets"
+        },
+        {
+          "title": "Experiment Report (powered by Amplitude AI)",
+          "description": "Experiment Reports automatically generate a structured, AI-powered writeup of your experiment directly inside an Amplitude Notebook with a single click from the new Reports tab on an experiment.",
+          "date": "2026-01-28",
+          "url": "https://amplitude.com/releases/experiment-report-powered-by-amplitude-ai"
+        },
+        {
+          "title": "Centralized Role Based Access Controls (RBAC) with Custom Roles",
+          "description": "As we continue to scale with large enterprise customers, we’re excited to announce GA for RBAC, giving admins more clarity, flexibility, and control over feature access across Amplitude.",
+          "date": "2026-01-27",
+          "url": "https://amplitude.com/releases/centralized-role-based-access-controls-rbac-with-custom-roles"
+        },
+        {
+          "title": "Inline Validation for Required CTAs",
+          "description": "We replaced the single CTA 'required' tooltip with per-input error messages and borders, so forms with multiple survey inputs now clearly show which specific fields are required. This makes validation much clearer and harder to miss.",
+          "date": "2026-01-26",
+          "url": "https://amplitude.com/releases/inline-validation-for-required-ctas"
+        },
+        {
+          "title": "Two cookie problem resolution in latest analytics-browser SDK",
+          "description": "Fix for an edge-case in the analytics browser SDK where user data was written to one cookie and read from another, causing user profile data resets and session issues.",
+          "date": "2026-01-23",
+          "url": "https://amplitude.com/releases/two-cookie-problem-resolution-in-latest-analytics-browser-sdk"
+        },
+        {
+          "title": "Nav Graph Dialog Support for Autocapture",
+          "description": "Element interactions autocapture now works inside dialogs, capturing interactions in any dialog window that were previously missed.",
+          "date": "2026-01-20",
+          "url": "https://amplitude.com/releases/nav-graph-dialog-support-for-autocapture"
+        },
+        {
+          "title": "Freeform event + property names for G&S triggers",
+          "description": "Freeform event + property names for Guides & Surveys triggers allow triggering guides/surveys based on events or properties that have not yet been tracked or will never be tracked in Amplitude.",
+          "date": "2026-01-16",
+          "url": "https://amplitude.com/releases/freeform-event-property-names-for-gs-triggers"
+        },
+        {
+          "title": "Multi-Question Steps for Surveys",
+          "description": "Previously surveys were limited to a single input (question) per step - if you wanted to ask multiple questions you had to do so over the course of several steps. Starting early this month customers are now able to ask up to 10 questions in a single step! A new, optional label input also allows…",
+          "date": "2026-01-16",
+          "url": "https://amplitude.com/releases/multi-question-steps-for-surveys"
+        },
+        {
+          "title": "Preview mode support for MPA's",
+          "description": "Preview mode didn't really work for MPA's (multi-page apps) before. Now it does :) This should make initial activation, continuous iteration, and testing much easier for customers with MPA's.",
+          "date": "2026-01-16",
+          "url": "https://amplitude.com/releases/preview-mode-support-for-mpas"
+        },
+        {
+          "title": "Guides and Surveys Timeline View",
+          "description": "Customers are excited by Experiment's new Timeline View, and wanted the same for Guides and Surveys as they can also be scheduled.",
+          "date": "2026-01-14",
+          "url": "https://amplitude.com/releases/guides-and-surveys-timeline-view"
+        },
+        {
+          "title": "New External MCP Tools: Creation, Edits, Cohorts, Users, and Feedback",
+          "description": "We've updated the default tools available in the External MCP server based on recent usage, testing, and tool additions! Users can now edit charts, create dashboards / experiments / cohorts, and fetch user, cohort, and customer feedback data via AI clients like Claude Code and Cursor.",
+          "date": "2026-01-09",
+          "url": "https://amplitude.com/releases/new-external-mcp-tools-creation-edits-cohorts-users-and-feedback"
+        },
+        {
+          "title": "Session Replay Amplitude Session Matching",
+          "description": "Session Replay now offers multiple session matching options to link device and session information from Session Replay to Amplitude sessions, supporting custom session definitions and providing flexibility while keeping setup lightweight.",
+          "date": "2026-01-08",
+          "url": "https://amplitude.com/releases/session-replay-amplitude-session-matching"
+        },
+        {
+          "title": "Annotations Rest API (v3) and additional improvements",
+          "description": "New REST API endpoints have been added to manage annotation categories and access new annotation fields like end date, along with several quality of life improvements for annotations.",
+          "date": "2025-12-29",
+          "url": "https://amplitude.com/releases/annotations-rest-api-v3-and-additional-improvements"
+        },
+        {
+          "title": "General destinations page and event streaming improvements",
+          "description": "We've made several improvements to event streaming and the destinations page based on customer feedback and usage insights to enhance setup experience and usability.",
+          "date": "2025-12-23",
+          "url": "https://amplitude.com/releases/general-destinations-page-and-event-streaming-improvements"
+        },
+        {
+          "title": "Streaming transformation (special property) improvements",
+          "description": "Improvements and clarifications have been made to streaming transformation related to special properties to enhance customer experience and reduce support load.",
+          "date": "2025-12-23",
+          "url": "https://amplitude.com/releases/streaming-transformation-special-property-improvements"
+        },
+        {
+          "title": "New Duration Estimator",
+          "description": "The new Duration Estimator transforms how you plan web and feature experiments by automating busywork and making trade-offs transparent for realistic test timelines.",
+          "date": "2025-12-19",
+          "url": "https://amplitude.com/releases/new-duration-estimator"
+        },
+        {
+          "title": "Web Vitals Metrics Hub",
+          "description": "Visualize web vitals with our dedicated Web Vitals marketing hub. Enable Web Vitals on your browser SDK to start collecting data, and then visit our new Marketing Hub to be able to visualize and interact with the data.",
+          "date": "2025-12-18",
+          "url": "https://amplitude.com/releases/web-vitals-metrics-hub"
+        },
+        {
+          "title": "AI Controls + Org-Level AI Context",
+          "description": "A new tab, AI Controls, in org settings is now the home for Amplitude AI configs, context management, and future enterprise AI controls. The first feature is AI Context input for providing org-level context to Ask AI and Agents to improve relevance and accuracy.",
+          "date": "2025-12-15",
+          "url": "https://amplitude.com/releases/ai-controls-v1-org-level-ai-context"
+        },
+        {
+          "title": "Capture Session Replays via the Chrome Extension",
+          "description": "You can now capture Session Replays directly from the Amplitude Chrome extension, no code changes required.",
+          "date": "2025-12-15",
+          "url": "https://amplitude.com/releases/capture-session-replays-via-the-chrome-extension"
+        },
+        {
+          "title": "Improved SR querying - users can view all (or at least way more) of their replays",
+          "description": "Customers are now able to view anywhere from 1.1-10000x more replays than they could before without any additional effort.",
+          "date": "2025-12-13",
+          "url": "https://amplitude.com/releases/improved-sr-querying-users-can-view-all-or-at-least-way-more-of-their-replays"
+        },
+        {
+          "title": "Default Threshold for Session Replay List",
+          "description": "Implemented a default threshold of 10 seconds for the session replay list to improve quality of life for organizations that collect very short replays.",
+          "date": "2025-12-12",
+          "url": "https://amplitude.com/releases/default-threshold-for-session-replay-list"
+        },
+        {
+          "title": "SESSIONTOTALS now works in Event Segmentation",
+          "description": "You can now use SESSIONTOTALS(event) to count how many sessions include a given event or in a metric. Small update, big quality-of-life win.",
+          "date": "2025-12-09",
+          "url": "https://amplitude.com/releases/sessiontotals-now-works-in-event-segmentation"
+        },
+        {
+          "title": "Labeled Events in Custom Events",
+          "description": "Labeled events can now be used in custom events as well as inline custom events on charts",
+          "date": "2025-12-08",
+          "url": "https://amplitude.com/releases/labeled-events-in-custom-events"
+        },
+        {
+          "title": "TRC General Availability",
+          "description": "The TRC feature has been generally available for all applicable organizations.",
+          "date": "2025-11-25",
+          "url": "https://amplitude.com/releases/trc-general-availability"
+        },
+        {
+          "title": "Debug Guides and Surveys with the Amp Chrome Extension",
+          "description": "Quick access to verify SDK Setup, troubleshoot guides and surveys, preview directly, view user properties, and manage events.",
+          "date": "2025-11-24",
+          "url": "https://amplitude.com/releases/debug-guides-and-surveys-with-the-amp-chrome-extension"
+        },
+        {
+          "title": "Network Request and Frustration Interaction Tracking",
+          "description": "Enable tracking of network request events and frustration interactions such as rage clicks and dead clicks in the Amplitude Browser SDK.",
+          "date": "2025-11-21",
+          "url": "https://amplitude.com/releases/network-request-and-frustration-interaction-tracking"
+        },
+        {
+          "title": "Data Assistant: Automated Tasks",
+          "description": "Automated tasks are now available to all of our enterprise customers to help build workflows that monitor and maintain cleaner data.",
+          "date": "2025-11-18",
+          "url": "https://amplitude.com/releases/data-assistant-automated-tasks"
+        },
+        {
+          "title": "AI Feedback",
+          "description": "Amplitude’s AI Feedback uses AI to analyze reviews, surveys, and user feedback at scale, turning unstructured language into clear insights about customer needs and product opportunities.",
+          "date": "2025-11-12",
+          "url": "https://amplitude.com/releases/ai-feedback"
+        },
+        {
+          "title": "Conditional Logic V2 (now with user properties)",
+          "description": "Personalize guides and surveys with conditional actions or branching paths based on user properties.",
+          "date": "2025-11-10",
+          "url": "https://amplitude.com/releases/conditional-logic-v2-now-with-user-properties"
+        },
+        {
+          "title": "Autocapture: Page Properties",
+          "description": "Autocapture will now include new page properties consistently across both all Autocapture events and precisely-tracked events, adding more ways to filter analyses just by using the latest Browser SDK.",
+          "date": "2025-11-03",
+          "url": "https://amplitude.com/releases/autocapture-page-properties"
+        },
+        {
+          "title": "Currency Conversion OOTB derived properties in event streaming",
+          "description": "Event streaming pipeline is now able to forward currency converted revenue and currency converted price to final destination. The target currency for property calculation can be set in org settings page, defaulting to USD if not set.",
+          "date": "2025-10-31",
+          "url": "https://amplitude.com/releases/currency-conversion-ootb-derived-properties-in-event-streaming"
+        },
+        {
+          "title": "Improved Notifications for Data Warehouse Activity",
+          "description": "More connection lifecycle events now trigger emails to be sent out to customers, and existing emails have more detail to help customers troubleshoot issues if they arise.",
+          "date": "2025-10-31",
+          "url": "https://amplitude.com/releases/improved-notifications-for-data-warehouse-activity"
+        },
+        {
+          "title": "New Popover positions",
+          "description": "Corner positions blocking important UI? Try any of top-center, right-center, bottom-center, or left-center instead!",
+          "date": "2025-10-31",
+          "url": "https://amplitude.com/releases/guides-new-popover-positions"
+        },
+        {
+          "title": "SDK remote config server url for proxy",
+          "description": "This change allows users to specify a custom server URL for remote configuration requests, enabling them to proxy these requests through their own servers to bypass ad blockers or implement custom routing.",
+          "date": "2025-10-23",
+          "url": "https://amplitude.com/releases/1761238563.263249"
+        },
+        {
+          "title": "TikTok, LinkedIn and X Ad sources",
+          "description": "Incorporated customer feedback and improved overall usability of TikTok, LinkedIn, and X Ad sources.",
+          "date": "2025-10-23",
+          "url": "https://amplitude.com/releases/tiktok-linkedin-and-x-ad-sources"
+        },
+        {
+          "title": "Usability win: Duplicate Charts from Dashboards",
+          "description": "A small, but mighty usability win for power users who make a lot of charts. Isn't it annoying to need to open a chart to duplicate it? not anymore! Available for all plans and in EU as of this morning.",
+          "date": "2025-10-23",
+          "url": "https://amplitude.com/releases/duplicate-charts-from-dashboards"
+        },
+        {
+          "title": "Amplitude MCP",
+          "description": "Amplitude MCP connects external AI clients to Amplitude so that customers and agents can interact directly with our data and functionality, wherever they want to work.",
+          "date": "2025-10-21",
+          "url": "https://amplitude.com/releases/amplitude-mcp"
+        },
+        {
+          "title": "Guides and Surveys themes — custom CSS",
+          "description": "Users have the ability to write custom CSS directly on the theme to customize to their heart's content.",
+          "date": "2025-10-21",
+          "url": "https://amplitude.com/releases/1761081647.104099"
+        },
+        {
+          "title": "Web Vitals Metrics Collection",
+          "description": "Collect web vitals metrics (INP, FCP, LCP, CLS) as Amplitude events to gain insights into your site's performance and SEO ranking.",
+          "date": "2025-10-21",
+          "url": "https://amplitude.com/releases/web-vitals-metrics-collection"
+        },
+        {
+          "title": "Purchase Hub for Ecommerce Checkout Analysis",
+          "description": "A hub designed to educate ecommerce users on how to effectively use Amplitude to track and analyze complex checkout experiences.",
+          "date": "2025-10-17",
+          "url": "https://amplitude.com/releases/1760692055.223799"
+        },
+        {
+          "title": "Automated Insights",
+          "description": "Leverage AI to do \"deep research\" on your chart to identify hidden trends, patterns, and root-causes by doing complex analytical workflows in minutes that would take hours by a human user!",
+          "date": "2025-10-16",
+          "url": "https://amplitude.com/releases/automated-insights"
+        },
+        {
+          "title": "Funnels Available from Microscope Menu",
+          "description": "Funnels are available now from the Microscope menu when clicking a node.",
+          "date": "2025-10-08",
+          "url": "https://amplitude.com/releases/1759951038.748179"
+        },
+        {
+          "title": "Streaming out Lookup Properties",
+          "description": "Streaming Lookup Properties expands our Event Streaming functionality by enabling customers to not only enrich events with lookup values but also stream those enriched properties to their connected destinations.",
+          "date": "2025-09-30",
+          "url": "https://amplitude.com/releases/streaming-out-lookup-properties"
+        },
+        {
+          "title": "Journeys Sunburst Visualization — New Chart Type",
+          "description": "Sunburst adds a compact, radial view of top user paths in Journeys with intuitive drill-down. It simplifies exploration of complex flows and improves storytelling.",
+          "date": "2025-09-29",
+          "url": "https://amplitude.com/releases/journeys-sunburst-visualization-new-chart-type"
+        },
+        {
+          "title": "Autocapture Masking & Data Protection",
+          "description": "New Autocapture masking and data protection enables users to mask additional sensitive data with the use of specific tags, regex patterns and exclude URL lists.",
+          "date": "2025-09-26",
+          "url": "https://amplitude.com/releases/autocapture-masking-data-protection"
+        },
+        {
+          "title": "Chart Chat",
+          "description": "Chart Chat is now GA-ready and available to all non-Enterprise customers.",
+          "date": "2025-09-26",
+          "url": "https://amplitude.com/releases/chart-chat"
+        },
+        {
+          "title": "Flag and Experiment Approvals Workflow",
+          "description": "After a successful closed beta, approvals is going GA. Customers can now require peer approvals or approval by a limited number of users for their projects to start or schedule flags and experiments and apply changes to critical fields.",
+          "date": "2025-09-22",
+          "url": "https://amplitude.com/releases/flag-and-experiment-approvals-workflow"
+        },
+        {
+          "title": "Redesigned Invite Modal",
+          "description": "We’re releasing a redesigned Invite Modal to make it easier and faster for users to bring teammates into Amplitude. This update unifies & streamlines the invite flow, adds support for Google Contacts, and introduces a more flexible UI that can adapt based on plan type and org settings.",
+          "date": "2025-09-22",
+          "url": "https://amplitude.com/releases/redesigned-invite-modal"
+        },
+        {
+          "title": "Improved Themes Preview UX for Guides and Surveys",
+          "description": "When building guides and surveys, the web preview will now show their published theme instead of their draft theme. Additionally, users can preview specific guides or surveys while editing a theme.",
+          "date": "2025-09-19",
+          "url": "https://amplitude.com/releases/improved-themes-preview-ux-for-guides-and-surveys"
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-19T07:11:32.196Z"
+  "lastUpdated": "2026-12-27T11:24:45.091Z"
 }
